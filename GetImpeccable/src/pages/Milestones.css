@@ -1,0 +1,647 @@
+/* ROADMAP */
+
+.roadmap {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 80px;
+  overflow-x: auto;
+  padding: 40px 20px 100px;
+}
+
+/* Curved Road */
+
+.roadmap::before {
+  content: "";
+  position: absolute;
+  top: 150px;
+  left: 0;
+  width: 100%;
+  height: 120px;
+
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      #DDA112 0 10px,
+      transparent 10px 20px
+    );
+
+  border-radius: 100px;
+  opacity: .6;
+}
+
+.roadmap-step {
+  position: relative;
+  min-width: 260px;
+  text-align: center;
+  z-index: 2;
+}
+
+/* IMAGE */
+
+.roadmap-image {
+  width: 170px;
+  height: 170px;
+  margin: 0 auto;
+}
+
+.roadmap-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 5px solid #DDA112;
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,.12);
+}
+
+/* HILL */
+
+.roadmap-hill {
+  width: 180px;
+  height: 50px;
+
+  margin: -10px auto 20px;
+
+  background: #4b6508;
+
+  border-radius: 100px 100px 0 0;
+  position: relative;
+}
+
+.roadmap-year {
+  position: absolute;
+
+  top: -15px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background: #DDA112;
+  color: white;
+
+  padding: 8px 18px;
+  border-radius: 25px;
+
+  font-weight: 700;
+}
+
+/* TEXT */
+
+.roadmap-content h3 {
+  font-size: 1.4rem;
+  color: #274001;
+  margin-bottom: 10px;
+}
+
+.roadmap-content p {
+  line-height: 1.7;
+  color: #666;
+}
+
+.roadmap-tag {
+  display: inline-block;
+
+  background: rgba(221,161,18,.15);
+  color: #DDA112;
+
+  padding: 6px 14px;
+  border-radius: 20px;
+
+  margin-bottom: 12px;
+
+  font-size: .75rem;
+  font-weight: 700;
+}
+.about-hero {
+  position: relative;
+  width: 100%;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: #000000; /* fallback while the image loads */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Dark layer sits ON TOP of the image */
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to right,
+    rgba(5, 5, 9, 0.92) 0%,
+    rgba(8, 8, 12, 0.82) 38%,
+    rgba(12, 10, 8, 0.5) 72%,
+    rgba(5, 5, 9, 0.68) 100%
+  );
+}
+
+.about-hero-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about-hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+  margin: 0 0 18px 0;
+}
+
+.about-hero-highlight {
+  color: #DDA112;
+}
+
+.about-hero-description {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 620px;
+  margin: 0 0 30px 0;
+}
+
+.about-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 38px;
+}
+
+.btn-primary-gold {
+  background-color: var(--primary-gold);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 14px 28px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary-gold:hover {
+  background-color: #c48e0f;
+}
+
+.btn-secondary-outline {
+  background-color: transparent;
+  color:  white;
+  border: 1.5px solid  #DDA112;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 14px 28px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary-outline:hover {
+  
+  background-color:  #DDA112;
+}
+.about-hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.about-hero-features span:not(:last-child)::after {
+  content: " •";
+  margin-left: 12px;
+  color: #DDA112;
+}
+
+/* ---------- Shared section headers ---------- */
+.about-section-header {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 48px;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #DDA112;
+  margin-bottom: 14px;
+}
+
+.about-eyebrow-dark {
+  color: #DDA112;
+}
+
+.about-section-title {
+  font-size: clamp(1.9rem, 3.5vw, 2.4rem);
+  font-weight: 800;
+  color: #1a1a1a;
+  letter-spacing: -0.3px;
+  margin: 0 0 16px 0;
+}
+
+.about-section-title-light {
+  color: #ffffff;
+}
+
+.about-underline {
+  display: block;
+  width: 84px;
+  height: 4px;
+  border-radius: 20px;
+  background: #DDA112;
+  margin: 0 auto 22px;
+}
+
+.about-section-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #6a6a6a;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.about-section-text-light {
+  color: rgba(255, 255, 255, 0.78);
+}
+.road-svg {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  height: 250px;
+  z-index: 1;
+}
+
+.road-svg path {
+  fill: none;
+  stroke: #DDA112;
+  stroke-width: 4;
+  stroke-dasharray: 10 10;
+}
+#ostory {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+#ostory h2.title {
+    color: black;
+}
+
+#ostory h2 {
+    font-size: 40px;
+    color: black;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+/* UNDERLINE */
+
+.overline {
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: #DDA112;
+    margin: 0 auto 20px;
+    border-radius: 20px;
+}
+
+/* MISSION */
+
+.mission-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #646464;
+    max-width: 720px;
+    padding: 0 20px;
+    margin: auto;
+    box-sizing: border-box;
+}
+/* =========================================================
+   MOBILE ROADMAP
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+  /* ---------- Hero ---------- */
+
+  .about-hero {
+    min-height: 620px;
+    background-position: center;
+  }
+
+  .about-hero-container {
+    padding: 60px 20px;
+  }
+
+  .about-hero-title {
+    font-size: 2.3rem;
+  }
+
+  .about-hero-description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .about-hero-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .about-btn-primary,
+  .about-btn-outline {
+    justify-content: center;
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+  }
+
+  .about-hero-features {
+    gap: 8px;
+    font-size: 0.9rem;
+  }
+
+
+  /* =====================================================
+     ROADMAP
+     ===================================================== */
+
+  .roadmap-section {
+    padding: 60px 20px;
+    overflow: hidden;
+  }
+
+  .roadmap-header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .roadmap-header h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .roadmap-header p {
+    font-size: 0.95rem;
+    color: #666;
+  }
+
+
+  /* Remove horizontal desktop layout */
+
+  .roadmap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+
+    margin-top: 0;
+    padding: 20px 0 60px;
+
+    overflow: visible;
+  }
+
+
+  /* Remove the old horizontal road */
+
+  .roadmap::before {
+    display: none;
+  }
+
+  .road-svg {
+    display: none;
+  }
+
+
+  /* =====================================================
+     VERTICAL ROAD
+     ===================================================== */
+
+  .roadmap {
+    position: relative;
+  }
+
+  .roadmap::after {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 4px;
+
+    background: repeating-linear-gradient(
+      to bottom,
+      #DDA112 0 10px,
+      transparent 10px 20px
+    );
+
+    z-index: 0;
+  }
+
+
+  /* =====================================================
+     MILESTONE
+     ===================================================== */
+
+  .roadmap-step {
+    width: 100%;
+    max-width: 360px;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    z-index: 2;
+  }
+
+
+  /* =====================================================
+     IMAGE
+     ===================================================== */
+
+  .roadmap-image {
+    width: 145px;
+    height: 145px;
+
+    margin: 0 auto 0;
+
+    position: relative;
+    z-index: 3;
+  }
+
+  .roadmap-image img {
+    border-width: 4px;
+  }
+
+
+  /* =====================================================
+     GREEN HILL
+     ===================================================== */
+
+  .roadmap-hill {
+    width: 155px;
+    height: 45px;
+
+    margin: -8px auto 20px;
+
+    z-index: 3;
+  }
+
+
+  /* =====================================================
+     YEAR
+     ===================================================== */
+
+  .roadmap-year {
+    top: -13px;
+
+    padding: 7px 16px;
+
+    font-size: 0.85rem;
+
+    white-space: nowrap;
+  }
+
+
+  /* =====================================================
+     TEXT
+     ===================================================== */
+
+  .roadmap-content {
+    background: #ffffff;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 0 10px;
+  }
+
+  .roadmap-content h3 {
+    font-size: 1.25rem;
+    line-height: 1.3;
+
+    margin-bottom: 10px;
+  }
+
+  .roadmap-content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+
+    margin: 0;
+  }
+
+
+  /* =====================================================
+     FUTURE MILESTONE
+     ===================================================== */
+
+  .future-milestone .roadmap-image img {
+    border-style: dashed;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .about-hero {
+    min-height: 650px;
+  }
+
+  .about-hero-container {
+    padding: 50px 18px;
+  }
+
+  .about-hero-title {
+    font-size: 2rem;
+  }
+
+  .about-hero-highlight {
+    display: block;
+    margin-top: 8px;
+  }
+
+  .about-hero-description {
+    font-size: 0.95rem;
+  }
+
+  .about-hero-features {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .about-hero-features span:not(:last-child)::after {
+    content: "";
+    margin-left: 0;
+  }
+
+
+  /* Roadmap */
+
+  .roadmap-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .roadmap {
+    gap: 60px;
+  }
+
+  .roadmap-step {
+    max-width: 330px;
+  }
+
+  .roadmap-image {
+    width: 130px;
+    height: 130px;
+  }
+
+  .roadmap-hill {
+    width: 145px;
+    height: 42px;
+  }
+
+  .roadmap-content h3 {
+    font-size: 1.15rem;
+  }
+
+  .roadmap-content p {
+    font-size: 0.9rem;
+  }
+}

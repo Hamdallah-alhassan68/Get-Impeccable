@@ -1,0 +1,225 @@
+/* ======================= POPUP SYSTEM ======================= */
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(13, 14, 17, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: popup-fade 0.2s ease;
+}
+
+.popup-card {
+  width: min(440px, calc(100vw - 40px));
+  border-radius: 22px;
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.35);
+  position: relative;
+  padding: 34px 30px;
+  text-align: center;
+  animation: popup-pop 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* --- Gold (default) tone --- */
+.popup--gold {
+  background: #ffffff;
+  border: 2px solid rgba(221, 161, 18, 0.45);
+  background-image: radial-gradient(circle at 50% 0%, rgba(221, 161, 18, 0.12), transparent 55%);
+}
+
+/* --- Celebrate tone (incoming / exciting news) --- */
+.popup--celebrate {
+  background: linear-gradient(160deg, #fff7e6 0%, #ffe9bd 45%, #0d0e11 100%);
+  border: 2px solid #DDA112;
+  box-shadow: 0 0 0 1px rgba(221, 161, 18, 0.35), 0 26px 54px rgba(0, 0, 0, 0.4);
+  color: #1a1a1a;
+}
+
+.popup--celebrate::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  background: radial-gradient(circle at 50% 28%, rgba(221, 161, 18, 0.22), transparent 60%);
+  pointer-events: none;
+}
+
+.popup-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(221, 161, 18, 0.14);
+  color: #1a1a1a;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.popup-close:hover {
+  background: #DDA112;
+  color: #ffffff;
+  transform: rotate(90deg);
+}
+
+.popup-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  background: rgba(221, 161, 18, 0.16);
+  color: #d36f00;
+  border: 1px solid rgba(221, 161, 18, 0.35);
+  padding: 6px 14px;
+  border-radius: 22px;
+  margin-bottom: 18px;
+}
+
+.popup--celebrate .popup-badge {
+  background: #DDA112;
+  color: #ffffff;
+  animation: popup-pulse 1.4s ease-in-out infinite;
+}
+
+.popup-title {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  letter-spacing: -0.3px;
+  margin: 0 0 12px 0;
+}
+
+.popup--celebrate .popup-title {
+  font-size: 1.9rem;
+}
+
+.popup-text {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #4a4a4a;
+  margin: 0 0 26px 0;
+}
+
+.popup--celebrate .popup-text {
+  color: #5c5c5c;
+}
+
+.popup-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.popup-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #DDA112;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 12px 24px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  width: 100%;
+  justify-content: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.popup-btn:hover {
+  background: #c48e0f;
+  transform: translateY(-2px);
+}
+
+.popup-btn.ghost {
+  background: transparent;
+  color: #7a7a7a;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.popup-btn.ghost:hover {
+  color: #1a1a1a;
+  border-color: #DDA112;
+}
+
+@keyframes popup-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popup-pop {
+  from { opacity: 0; transform: scale(0.85) translateY(18px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes popup-pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(221, 161, 18, 0.5); }
+  50% { transform: scale(1.06); box-shadow: 0 0 0 10px rgba(221, 161, 18, 0.25); }
+}
+
+/* ---------- Floating quick actions ---------- */
+.quick-actions {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 1500;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.qa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 10px 14px;
+  border-radius: 30px;
+  background: #0d0e11;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.qa-btn > span:first-child {
+  font-size: 1.05rem;
+}
+
+.qa-btn:hover {
+  background: #DDA112;
+  transform: translateY(-2px);
+}
+
+.qa-label {
+  display: inline-block;
+}
+
+/* On small screens show only the emojis to avoid clutter. */
+@media (max-width: 700px) {
+  .qa-btn {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+  }
+
+  .qa-label {
+    display: none;
+  }
+}
