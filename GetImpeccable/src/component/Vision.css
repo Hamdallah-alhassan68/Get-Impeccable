@@ -1,0 +1,180 @@
+.aboutus {
+  width: 100%;
+  padding: 80px 3%;
+  background: #ffffff;
+}
+
+/* HEADING */
+
+#ostory {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+#ostory h2.title {
+    color: #274001;
+}
+
+#ostory h2 {
+    font-size: 40px;
+    color: black;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+/* UNDERLINE */
+
+.overline {
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: #DDA112;
+    margin: 0 auto 20px;
+    border-radius: 20px;
+}
+
+/* MISSION */
+
+.mission-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #646464;
+    max-width: 720px;
+    padding: 0 20px;
+    margin: auto;
+    box-sizing: border-box;
+    padding-bottom: 20px;
+}
+
+
+.aboutus-heading h1 {
+  font-size: 40px;
+  color: #274001;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.aboutus-heading p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* CONTAINER */
+
+.aboutus-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: nowrap;
+}
+
+/* BOXES */
+
+.about-box {
+  background-color: #faf5f5;
+  width: 500px;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.4s ease;
+  padding-bottom: 35px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HOVER EFFECT */
+
+.about-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGES */
+
+.about-box img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+/* TITLES */
+
+.about-box h2 {
+  font-size: 27px;
+  color: #274001;
+  margin: 25px 20px 15px;
+  font-weight: 700;
+}
+
+/* PARAGRAPHS */
+
+.about-box p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.8;
+  margin: 0 20px 20px;
+  flex-grow: 1;
+}
+
+/* ICON */
+
+.about-box i {
+  font-size: 30px;
+  color: #ff9900;
+  margin-left: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.about-box i:hover {
+  transform: translateX(8px);
+}
+
+/* TABLET */
+
+
+@media (max-width: 1024px) {
+    .about-box {
+    width: 350px;
+  }
+  .aboutus-container {
+    flex-wrap: wrap;
+  } 
+}
+@media (max-width: 800px) {
+    .about-box {
+    width: 450px;
+  }
+  .aboutus-container {
+    flex-wrap: wrap;
+  } 
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .aboutus {
+    padding: 60px 5%;
+  }
+  .about-box {
+    width: 350px;
+  }
+
+  .aboutus-heading h1 {
+    font-size: 32px;
+  }
+
+  .aboutus-container {
+    gap: 25px;
+  }
+
+  .about-box img {
+    height: 220px;
+  }
+}

@@ -1,0 +1,156 @@
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Card Base --- */
+.team-card {
+  position: relative;
+  height: 420px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Image & Front Info --- */
+.team-card-image-wrapper {
+  width: 100%;
+  height: 310px;
+  overflow: hidden;
+  background-color: #f4f4f4;
+}
+
+.team-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.team-card:hover .team-card-img {
+  transform: scale(1.05);
+}
+
+.team-card-info-front {
+  background-color: #ffffff;
+  padding: 16px 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.team-card-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0d0e11;
+  margin: 0 0 4px 0;
+}
+
+.team-card-role {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #dda112;
+  margin: 0 0 4px 0;
+}
+
+.team-card-country {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #777777;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+/* --- Hover Overlay Layer (Slides up smoothly on hover) --- */
+.team-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0d0e11; /* Black theme overlay */
+  border: 1.5px solid #dda112;
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-sizing: border-box;
+
+  /* Hidden state */
+  opacity: 0;
+  transform: translateY(15px);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover State */
+.team-card:hover .team-card-overlay {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.team-card-overlay-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  text-align: center;
+}
+
+.team-card-overlay-name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 2px 0;
+}
+
+.team-card-overlay-role {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #dda112;
+}
+
+.team-card-bio {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #d0d0d0;
+  margin: 16px 0;
+}
+
+/* LinkedIn Button */
+.team-card-linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #dda112;
+  color: #0d0e11;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.team-card-linkedin svg {
+  width: 16px;
+  height: 16px;
+}
+
+.team-card-linkedin:hover {
+  background-color: #ffffff;
+  color: #0d0e11;
+  transform: translateY(-2px);
+}
