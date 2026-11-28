@@ -1,39 +1,34 @@
 import React, { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faHandPeace,
-  faMicrophone,
-  faUserAlt,
-  faChildren,
-  faSeedling,
-  faComment,
-  faHeart,
-  faClock,
-  faGlobe,
   faDiamond,
 } from "@fortawesome/free-solid-svg-icons";
 import "./Delegate.css";
 import heroImage from "../assets/Kenya Delegates.jpg";
+import imgEvent from "../assets/slide1.jpg";
+import imgWorkshop from "../assets/program1.jpg";
+import imgCommunity from "../assets/slide2.jpg";
+import imgCampaign from "../assets/sdg5.jpg";
 import submitForm from "../utils/api";
 
 const roles = [
   {
-    icon: faMicrophone,
+    image: imgEvent,
     title: "Event Representation",
     text: "Represent Get Impeccable at conferences, summits, and panels — sharing our mission with new audiences.",
   },
   {
-    icon: faUserAlt,
+    image: imgWorkshop,
     title: "Workshop Facilitation",
     text: "Design and lead youth sessions via our specific inaugural trainings.",
   },
   {
-    icon: faSeedling,
+    image: imgCommunity,
     title: "Community Building",
     text: "Start and grow local Get Impeccable clubs in your school, campus, or neighborhood.",
   },
   {
-    icon: faComment,
+    image: imgCampaign,
     title: "Campaign Advocacy",
     text: "Drive destigmization campaigns that impede young people in remote communities from reaching their desired career and self.",
   },
@@ -45,12 +40,6 @@ const benefits = [
   "Certification and letters of recommendation for applications and careers.",
   "Mentorship from experienced professionals across every field.",
   "Possibilities Delegation and travel opportunities across Cameroon, Kenya, Ghana, and beyond.",
-];
-
-const requirements = [
-  { icon: faChildren, title: "Age 15–35", text: "You are a young African ready to grow and represent the movement." },
-  { icon: faHeart, title: "Passionate", text: "You believe in youth empowerment and growth as the default." },
-  { icon: faClock, title: "Available", text: "You can dedicate about 4–6 hours a month to training and activities." },
 ];
 
 const Delegate = () => {
@@ -85,31 +74,24 @@ const Delegate = () => {
           </p>
           <div className="about-hero-actions">
             <a href="#apply" className="about-btn-primary">Apply to Be a Delegate <span aria-hidden="true">→</span></a>
-            <a href="#role" className="about-btn-outline">See Your Role <span aria-hidden="true">→</span></a>
+
           </div>
-          <div className="about-hero-features">
-            <span> <FontAwesomeIcon icon={faHandPeace} className="icons" /> Represent</span>
-            <span><FontAwesomeIcon icon={faGlobe} className="icons" /> Pan-African</span>
-            <span><FontAwesomeIcon icon={faDiamond} className="icons" /> Leadership</span>
-          </div>
+         
         </div>
       </section>
 
       {/* ================= 2. WHAT DELEGATES DO ================= */}
       <section className="gi-section gi-section-light" id="role">
         <div className="gi-header">
-          <span className="gi-eyebrow">Your impact</span>
+         
           <h2 className="gi-title">What Delegates Do</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">Every delegate finds their own way to lead.</p>
+
         </div>
-        <div className="gi-grid gi-grid-4">
+        <div className="delegate-role-grid">
           {roles.map((r) => (
-            <article className="gi-card" key={r.title}>
-              {/* ✅ FIXED: Passed r.icon to FontAwesomeIcon */}
-              <span className="gi-card-icon" aria-hidden="true">
-                <FontAwesomeIcon icon={r.icon} />
-              </span>
+            <article className="delegate-role-card" key={r.title}>
+              <img src={r.image} alt="" loading="lazy" />
               <h3>{r.title}</h3>
               <p>{r.text}</p>
             </article>
@@ -120,12 +102,10 @@ const Delegate = () => {
       {/* ================= 3. WHY BECOME A DELEGATE ================= */}
       <section className="gi-section gi-section-dark">
         <div className="gi-header">
-          <span className="gi-eyebrow gi-eyebrow-dark">What's in it for you</span>
+
           <h2 className="gi-title gi-title-light">Why Become a Delegate?</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext gi-subtext-light">
-            Grow yourself while you grow the movement.
-          </p>
+          
         </div>
         <ul className="gi-check-list">
           {benefits.map((b) => (
@@ -137,38 +117,16 @@ const Delegate = () => {
         </div>
       </section>
 
-      {/* ================= 4. REQUIREMENTS ================= */}
-      <section className="gi-section gi-section-light">
-        <div className="gi-header">
-          <span className="gi-eyebrow">Who we're looking for</span>
-          <h2 className="gi-title">Requirements</h2>
-          <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">No experience needed — just heart and willingness to grow.</p>
-        </div>
-        <div className="gi-grid gi-grid-3">
-          {requirements.map((req) => (
-            <article className="gi-card" key={req.title}>
-              {/* ✅ FIXED: Passed req.icon to FontAwesomeIcon */}
-              <span className="gi-card-icon" aria-hidden="true">
-                <FontAwesomeIcon icon={req.icon} />
-              </span>
-              <h3>{req.title}</h3>
-              <p>{req.text}</p>
-            </article>
-          ))}
-        </div>
-      </section>
+   
 
       {/* ================= 5. DELEGATE APPLICATION FORM ================= */}
       <section className="gi-section gi-section-form" id="apply">
         <div className="gi-form-wrap">
           <div className="gi-header">
-            <span className="gi-eyebrow gi-eyebrow-dark">Apply today</span>
+
             <h2 className="gi-title gi-title-light">Become a Delegate</h2>
             <span className="gi-underline" aria-hidden="true"></span>
-            <p className="gi-subtext gi-subtext-light">
-              Tell us about yourself — selected delegates are announced in batches.
-            </p>
+            
           </div>
           {submitted ? (
             <div className="gi-success" role="status">

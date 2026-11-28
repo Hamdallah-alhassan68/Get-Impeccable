@@ -3,21 +3,21 @@ import "./Vision.css";
 import Vision from "../assets/vision.jpg"
 import Misiion from "../assets/body3.jpg"
 import Motto from "../assets/motto.jpg"
+import slide1 from "../assets/slide1.jpg"
+import slide2 from "../assets/slide2.jpg"
+import slide6 from "../assets/slide6.jpg"
+import slide7 from "../assets/slide7.jpg"
 
 const WhyGetImpeccable = () => {
   return (
     <div className="body">
     <section className="aboutus" id="aboutus">
       <div id="ostory">
-        <h2 id="ourstory">Why Get Impeccable</h2>
+        <h2 id="ourstory">Our Vision, Mission &amp; Motto</h2>
 
         <span className="overline"></span>
 
-        <p className="mission-text">
-          Empowering girls through education, mentorship, innovation, and
-          opportunities in STEAM to help them grow confidently, lead boldly,
-          and achieve their full potential.
-        </p>
+       
       </div>
 
       <div className="aboutus-container">
@@ -25,7 +25,7 @@ const WhyGetImpeccable = () => {
         {/* Vision */}
         <div className="about-box">
           <img
-            src={Vision}
+            src={slide1}
             alt="Vision"
           />
 
@@ -57,7 +57,7 @@ const WhyGetImpeccable = () => {
         {/* Impact */}
         <div className="about-box">
           <img
-            src={Motto}
+            src={slide6}
             alt="Community impact"
           />
 

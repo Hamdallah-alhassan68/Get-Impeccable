@@ -29,77 +29,77 @@ const testimonials = [
   },
   {
     name: "Audine",
-    role: "Community Member",
+    role: "Program Participant",
     image: audine,
     quote:
       "The mentorship sessions gave me direction and connected me with people who genuinely cared about my growth.",
   },
   {
     name: "Ayuckocha",
-    role: "Volunteer",
+    role: "Program Participant",
     image: ayuckocha,
     quote:
       "Get Impeccable created a supportive environment where I learned practical skills and met inspiring young leaders.",
   },
   {
     name: "Catherine",
-    role: "Training Participant",
+    role: "Program Participant",
     image: catherine,
     quote:
       "The experience encouraged me to think bigger and take action in my community through innovation and service.",
   },
   {
     name: "Foncham Mc Bright",
-    role: "Apt Mind Graduate",
+    role: "Program Participant",
     image: fonchamMcBright,
     quote:
       "I walked into Apt Mind shy and unsure. I walked out ready to lead my first community workshop — growth really is the default.",
   },
   {
     name: "Gloire",
-    role: "Delegate, Kenya",
+    role: "Program Participant",
     image: gloire,
     quote:
       "Representing Get Impeccable at the conference changed how I see my role as a young leader. I came back with real skills and a bigger network.",
   },
   {
     name: "Halipad Kerry",
-    role: "Entrepreneurial Minds Alumna",
+    role: "Program Participant",
     image: halipadKerry,
     quote:
       "From idea validation to my first pitch, the program gave me the tools and confidence to launch my small business.",
   },
   {
     name: "Jomi Kerry",
-    role: "Campaign Volunteer",
+    role: "Program Participant",
     image: jomiKerry,
     quote:
       "During the Menstrual Health Campaign I saw how education and dignity can change a whole community's conversation.",
   },
   {
     name: "Leslie",
-    role: "Volunteer, Cameroon",
+    role: "Program Participant",
     image: leslie,
     quote:
       "Facilitating sessions for younger participants reminded me how far I've come — and how much more we can build together.",
   },
   {
     name: "Loraine",
-    role: "21 Days Habit Participant",
+    role: "Program Participant",
     image: loraine,
     quote:
       "Twenty-one days of small daily wins built a routine I have now kept for a whole year. It really works.",
   },
   {
     name: "Luciene",
-    role: "AI Fundamentals Student",
+    role: "Program Participant",
     image: luciene,
     quote:
       "The AI class was practical from day one. I now use what I learned to improve my school projects and my job hunt.",
   },
   {
     name: "Muhysina",
-    role: "Career Development Mentee",
+    role: "Program Participant",
     image: muhysina,
     quote:
       "The coaching helped me rebuild my CV and ace my interview. I landed my first internship three weeks after the program.",
@@ -113,14 +113,14 @@ const testimonials = [
   },
   {
     name: "Roily",
-    role: "Community Member",
+    role: "Program Participant",
     image: roily,
     quote:
       "I never imagined a youth program could have such an impact. My confidence and skills have grown beyond what I expected.",
   },
   {
     name: "Valaine Mabou",
-    role: "Volunteer",
+    role: "Program Participant",
     image: valaineMabou,
     quote:
       "The community welcomed me from day one. Today I mentor younger participants the way I was once mentored.",

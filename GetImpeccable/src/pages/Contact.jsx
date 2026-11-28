@@ -61,25 +61,19 @@ const Contact = () => {
           </p>
           <div className="about-hero-actions">
             <a href="#form" className="about-btn-primary">Send a Message <span aria-hidden="true">→</span></a>
-            <a href="mailto:getimpeccable.organize@gmail.com" className="about-btn-outline">Email Us Directly <span aria-hidden="true">→</span></a>
+            
           </div>
-          <div className="about-hero-features">
-            <span><FontAwesomeIcon icon={faEnvelope}  className="icons"/> Quick replies</span>
-            <span><FontAwesomeIcon icon={faGlobe}  className="icons"/> 2 countries</span>
-            <span><FontAwesomeIcon icon={faHandshake} className="icons"/> Open to partners</span>
-          </div>
+          
         </div>
       </section>
 
       {/* ================= 2. CONTACT INFO ================= */}
       <section className="ct-section ct-section-white" id="info">
         <div className="gi-header">
-          <span className="gi-eyebrow">Reach us anywhere</span>
+
           <h2 className="gi-title">Where to Find Us</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">
-            Send us an email or reach our team in your country.
-          </p>
+         
         </div>
         <div className="ct-info-grid">
           <div className="ct-info-card">

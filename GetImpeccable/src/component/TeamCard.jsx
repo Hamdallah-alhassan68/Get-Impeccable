@@ -22,7 +22,8 @@ const TeamCard = ({ member, onSelect }) => {
           <span className="team-card-overlay-role">{member.role}</span>
 
           <p className="team-card-bio">
-            {member.bio ||
+            {member.summary ||
+              member.bio ||
               `${member.name} is a dedicated professional driving strategic growth and impactful initiatives at Get Impeccable.`}
           </p>
 

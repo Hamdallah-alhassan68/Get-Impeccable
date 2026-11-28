@@ -75,26 +75,20 @@ const About = () => {
           </p>
 
           <div className="about-hero-actions">
-            <Link to="/opportunities" className="about-btn-primary">
-              Join Our Community <span aria-hidden="true">→</span>
-            </Link>
+           
             <a href="#pillars" className="about-btn-outline">
               Explore Our Pillars <span aria-hidden="true">→</span>
             </a>
           </div>
 
-          <div className="about-hero-features">
-            <span className="feature-item"><FontAwesomeIcon icon={faChildren} className="icons"/> Youth-led.</span>
-            <span className="feature-item"><FontAwesomeIcon icon={faPersonBurst} className="icons"/> Impact driven.</span>
-            <span className="feature-item"><FontAwesomeIcon icon={faEarthAfrica} className="icons"/> Africa focused.</span>
-          </div>
+          
         </div>
       </section>
 
       {/* ================= 2. OUR STORY ================= */}
       <section className="about-story" id="our-story">
         <div className="about-section-header">
-          <span className="about-eyebrow">Who we are</span>
+
           <h2 className="about-section-title">Our Story</h2>
           <span className="about-underline" aria-hidden="true"></span>
         </div>
@@ -124,8 +118,8 @@ const About = () => {
       {/* ================= 3. CORE PILLARS ================= */}
       <section className="about-pillars" id="pillars">
         <div className="about-section-header">
-          <span className="about-eyebrow">What drives us</span>
           <h2 className="about-section-title">Our Core Pillars</h2>
+          
           <span className="about-underline" aria-hidden="true"></span>
           <p className="about-section-text">
             Everything we do is built on three pillars of growth that guide young
@@ -149,13 +143,10 @@ const About = () => {
       {/* ================= 4. SDGs ================= */}
       <section className="about-sdgs" id="sdgs">
         <div className="about-section-header">
-          <span className="about-eyebrow">Global goals</span>
+
           <h2 className="about-section-title">The SDGs We Work On</h2>
           <span className="about-underline" aria-hidden="true"></span>
-          <p className="about-section-text">
-            Our programs directly contribute to these United Nations Sustainable
-            Development Goals.
-          </p>
+          
         </div>
 
         <div className="about-sdgs-grid">
@@ -177,13 +168,10 @@ const About = () => {
       {/* ================= 6. MEET OUR TEAM ================= */}
       <section className="about-team" id="team">
         <div className="about-section-header">
-          <span className="about-eyebrow">Meet the people</span>
+
           <h2 className="about-section-title">Meet Our Team</h2>
           <span className="about-underline" aria-hidden="true"></span>
-          <p className="about-section-text">
-            Tap a photo to read a short story about each team member, or connect
-            directly on LinkedIn.
-          </p>
+          
         </div>
 
         <div className="team-grid">

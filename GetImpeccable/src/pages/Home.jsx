@@ -1,67 +1,66 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faChildren, faEarthAfrica} from '@fortawesome/free-solid-svg-icons';
-import { faPersonBurst} from '@fortawesome/free-solid-svg-icons';
- // or whichever icon you're using
 import "./Home.css";
-import Vision from "../component/Vision"
 import Impact from "../component/Impact";
 import Testimonials from "../component/Testimonial.jsx"
 import Partners from "../component/Partners.jsx";
 import { usePopup } from "../component/Popup";
-import { IconUsers } from "../component/Icons";
 
 // Your image imports
 import slide1 from "../assets/slide1.jpg";
-import slide2 from "../assets/slide2.jpg";
-import slide3 from "../assets/slide3.jpg";
-import slide4 from "../assets/slide4.jpg";
-import slide5 from "../assets/slide5.jpg";
 import slide6 from "../assets/slide6.jpg";
+import slide7 from "../assets/slide7.jpg";
+import slide2 from "../assets/slide2.jpg";
 import video from "../assets/hero.mp4"
+import heroPoster from "../assets/hero.png";
 import body1 from "../assets/body1.jpg"
 import body2 from "../assets/body2.jpg"
 import body3 from "../assets/body3.jpg"
 import body4 from "../assets/program1.jpg"
+import podcast from "../assets/podcast.png"
+import periodic from "../assets/periodic.jpg"
 
-
+  
 const slides = [
   {
-    image: slide1,
+    video: true,
     title: "BECOME",
     highlightTitle: "IMPECCABLE!",
-    subtitle: "Transfroming career aspirations to realities.",
-  },
-  {
-    image: slide2,
-    title: "BECOME",
-    highlightTitle: "IMPECCABLE!",
-    subtitle: "You may think its impossible to get into that industry till you met us",
-  },
-  {
-    image: slide3,
-    title: "BECOME",
-    highlightTitle: "IMPECCABLE!",
-    subtitle: "Targeting career-seeking youths in underprivildge commmunites often limiting their ability to dream.",
-  },
-  {
-    image: slide4,
-    title: "BECOME",
-    highlightTitle: "IMPECCABLE!",
-    subtitle: " Beyond it all you become entrepenuerial.",
-  },
-  {
-    image: slide5,
-    title: "BECOME",
-    highlightTitle: "IMPECCABLE!",
-    subtitle: "You think beyond the walls of limitations and aim far beyong the skies",
+    subtitle: "Empowering young Africans to discover their potential, grow their skills and create impact in their communities.",
   },
   {
     image: slide6,
     title: "BECOME",
     highlightTitle: "IMPECCABLE!",
     subtitle: "We have only just gean the movement. Know more today.",
+  },
+];
+
+const whyItems = [
+  {
+    text: "You become nurtured to explore your dream career.",
+    image: slide7,
+    alt: "Young women attending a skills workshop",
+  },
+  {
+    text: "You become an asset poised for socioeconomic change.",
+    image: body2,
+    alt: "Young people taking part in a community workshop",
+  },
+  {
+    text: "You gain better emotional intelligence to collaborate.",
+    image: body3,
+    alt: "Participants reaching their hands together in a teamwork gesture",
+  },
+  {
+    text: "You understand and gain the language of entrepreneurship.",
+    image: slide1,
+    alt: "A woman speaking at an event beside a projector screen",
+  },
+  {
+    text: "You realize you just need a better you to be a better professional.",
+    image: body4,
+    alt: "Young participants standing together during a program",
   },
 ];
 
@@ -101,8 +100,23 @@ function Home() {
             <div
               key={index}
               className={`hero-slide-bg ${isActive ? "active" : ""}`}
-              style={shouldLoad ? { backgroundImage: `url(${slide.image})` } : undefined}
-            />
+              style={shouldLoad && slide.image ? { backgroundImage: `url(${slide.image})` } : undefined}
+            >
+              {shouldLoad && slide.video && (
+                <video
+                  className="hero-slide-video"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="auto"
+                  poster={heroPoster}
+                  aria-hidden="true"
+                >
+                  <source src={video} type="video/mp4" />
+                </video>
+              )}
+            </div>
           );
         })}
       </div>
@@ -126,19 +140,11 @@ function Home() {
           </p>
 
           <div className="hero-action-buttons">
-            <Link to="/opportunities" className="btn-primary-gold">
-              Join Our Community <span className="arrow">→</span>
-            </Link>
             <Link to="/program" className="btn-secondary-outline">
               Explore Our Programs <span className="arrow">→</span>
             </Link>
           </div>
 
-          <div className="hero-features-footer">
-            <span className="feature-item"><FontAwesomeIcon icon={faChildren}  className="icons"/> Youth-led.</span>
-            <span className="feature-item"><FontAwesomeIcon icon={faPersonBurst} className="icons"/> Impact driven.</span>
-            <span className="feature-item"><FontAwesomeIcon icon={faEarthAfrica} className="icons"/> Africa focused.</span>
-          </div>
         </div>
       </div>
 
@@ -183,15 +189,30 @@ function Home() {
           </div>
 
           <div className="video-container">
-            {/* The source video is ~57 MB — preload="none" means it only
-                downloads when the visitor presses play. */}
-            <video controls preload="none" playsInline poster={body2}>
-              <source src={video} type="video/mp4" />
-            </video>
+          <img src={body1} alt="Get Impeccable community members" />
           </div>
         </div>
       </section>
-      <Vision/>
+      <section className="home-why-section" aria-labelledby="home-why-title">
+        <div className="home-why-header">
+          <h2 id="home-why-title">Why Get Impeccable?</h2>
+          <span className="overline" aria-hidden="true"></span>
+          <p>We help young people build the confidence and capabilities to shape their futures.</p>
+        </div>
+        <ol className="home-why-list">
+          {whyItems.map((item, index) => (
+            <li key={item.text}>
+              <div className="home-why-image-wrap">
+                <img src={item.image} alt={item.alt} loading="lazy" decoding="async" />
+                <span className="home-why-number" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+              </div>
+              <p>{item.text}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
       <Impact/>
        <section className="whatwedo" id="whatwedo">
 
@@ -209,7 +230,7 @@ function Home() {
 
         {/* PROGRAMS */}
         <div className="what-card">
-          <img src={body1} alt="Programs" />
+          <img src={slide2} alt="Programs" />
 
           <h3>Programs</h3>
 
@@ -228,14 +249,15 @@ function Home() {
 
         {/* PRODUCTS */}
         <div className="what-card">
-          <img src={body2} alt="Products" />
+          <img src={periodic} alt="Products" />
 
           <h3>Products</h3>
 
           <p>
             Innovative products such as the Periodic Maker and
             other community-focused solutions are designed to
-            address real challenges underpriviledge communities.
+            address real challenges while promoting creativity
+            and social impact.
           </p>
 
           <Link to="/product">Learn More</Link>
@@ -243,7 +265,7 @@ function Home() {
 
         {/* PODCAST */}
         <div className="what-card">
-          <img src={body3} alt="Podcast" />
+          <img src={podcast} alt="Podcast" />
 
           <h3>Podcast & Media</h3>
 
@@ -257,20 +279,7 @@ function Home() {
           <Link to="/podcast">Learn More</Link>
         </div>
 
-        {/* TRAININGS & CLASSES */}
-        <div className="what-card">
-          <img src={body4} alt="Training" />
-
-          <h3>Training & Classes</h3>
-
-          <p>
-            Classes and trainings such as EC-Challenge,
-            AI Fundamentals, Effective Research Guidance,
-            Career Development and Financial Litracy
-          </p>
-
-          <Link to="/classes">Learn More</Link>
-        </div>
+      
 
       </div>
 

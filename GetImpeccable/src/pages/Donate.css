@@ -150,7 +150,7 @@
 .gi-subtext {
   font-size: 1rem;
   line-height: 1.7;
-  color: #6a6a6a;
+  color: #111111;
   max-width: 640px;
   margin: 0 auto;
 }
@@ -179,6 +179,7 @@
 }
 
 .dn-impact-card {
+  min-width: 0;
   background: #ffffff;
   border: 1px solid rgba(221, 161, 18, 0.28);
   border-radius: 16px;
@@ -208,17 +209,25 @@
   margin-bottom: 16px;
 }
 
+.dn-impact-card > img {
+  display: block;
+  width: calc(100% + 44px);
+  height: 170px;
+  margin: -28px -22px 18px;
+  object-fit: cover;
+}
+
 .dn-impact-card h3 {
   font-size: 1.05rem;
   font-weight: 800;
-  color: #274001;
+  color: #111111;
   margin: 0 0 10px 0;
 }
 
 .dn-impact-card p {
   font-size: 0.87rem;
   line-height: 1.6;
-  color: #5f5f5f;
+  color: #111111;
   margin: 0;
 }
 
@@ -332,7 +341,7 @@
 }
 
 .dn-form-group input::placeholder {
-  color: #9a9a9a;
+  color: #111111;
 }
 
 .dn-form-group input:focus {
@@ -341,14 +350,14 @@
 }
 
 .dn-form-error {
-  color: #b00020;
+  color: #111111;
   font-size: 0.9rem;
   line-height: 1.5;
   margin: 0;
 }
 
 .dn-form-error a {
-  color: #274001;
+  color: #111111;
   font-weight: 600;
 }
 
@@ -381,7 +390,7 @@
 
 .dn-secure {
   font-size: 0.8rem;
-  color: #9a9a9a;
+  color: #111111;
   text-align: center;
   margin: 0;
 }
@@ -403,12 +412,12 @@
 }
 
 .dn-success p {
-  color: #5f5f5f;
+  color: #111111;
   margin: 0 0 10px 0;
 }
 
 .dn-success p a {
-  color: #274001;
+  color: #111111;
   font-weight: 600;
 }
 
@@ -426,6 +435,7 @@
 }
 
 .dn-course-card {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -452,16 +462,23 @@
   font-size: 34px;
 }
 
+.dn-course-card > img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
 .dn-course-card strong {
   font-size: 1rem;
   font-weight: 800;
-  color: #274001;
+  color: #111111;
 }
 
 .dn-course-card small {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #a1650a;
+  color: #111111;
 }
 
 .dn-course-card:hover strong,
@@ -472,7 +489,7 @@
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 992px) {
+@media (max-width: 1100px) {
   .about-hero {
     min-height: 520px;
   }
@@ -541,10 +558,23 @@
 /* ---------- Icon colors ---------- */
 .dn-impact-card > span,
 .dn-course-card > span {
-  color: #a1650a;
+  color: #111111;
 }
 
 .dn-course-card.active > span,
 .dn-course-card:hover > span {
   color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .dn-impact-grid,
+  .dn-course-grid {
+    max-width: 520px;
+    grid-template-columns: 1fr;
+  }
+
+  .dn-section {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
 }

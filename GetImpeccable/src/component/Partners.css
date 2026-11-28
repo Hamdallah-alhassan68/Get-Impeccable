@@ -52,7 +52,7 @@
 .partners-header h2 {
   margin: 0;
 
-  color: #274001;
+  color: #111111;
 
   font-size: clamp(2rem, 4vw, 2.8rem);
 
@@ -70,7 +70,7 @@
 
   max-width: 580px;
 
-  color: #666;
+  color: #111111;
 
   font-size: 1rem;
 

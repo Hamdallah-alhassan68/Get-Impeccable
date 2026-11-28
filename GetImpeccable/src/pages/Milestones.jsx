@@ -88,27 +88,21 @@ const Milestones = () => {
           </p>
 
           <div className="about-hero-actions">
-            <Link to="/opportunities" className="about-btn-primary">
-              Join Our Community <span aria-hidden="true">→</span>
-            </Link>
+          
 
             <Link to="/about" className="about-btn-outline">
               Explore Our Pillars <span aria-hidden="true">→</span>
             </Link>
           </div>
 
-          <div className="about-hero-features">
-            <span className="feature-item"><FontAwesomeIcon icon={faChildren} className="icons"/> Youth-led.</span>
-            <span className="feature-item"><FontAwesomeIcon icon={faPersonBurst} className="icons"/> Impact driven.</span>
-            <span className="feature-item"><FontAwesomeIcon icon={faEarthAfrica} className="icons"/> Africa focused.</span>
-          </div>
+          
         </div>
       </section>
 
       {/* ================= JOURNEY ================= */}
 
       <div id="ostory">
-        <h2 id="ourstory">Our Story</h2>
+        <h2 id="ourstory">Our Journey</h2>
 
         <span className="overline"></span>
 

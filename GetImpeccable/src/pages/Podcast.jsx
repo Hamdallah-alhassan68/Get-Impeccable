@@ -13,7 +13,7 @@ const podcastEpisodes = [
     description:
       "In this opening episode, we dive into actionable daily habits, overcoming self-doubt, and setting strong personal foundations for growth.",
     youtubeId: "WL61BMFdQLQ", // YouTube video ID or URL
-    spotifyUrl: "https://open.spotify.com",
+    spotifyUrl: "https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link",
     youtubeUrl: "https://www.youtube.com/watch?v=WL61BMFdQLQ",
   },
   {
@@ -25,7 +25,7 @@ const podcastEpisodes = [
     description:
       "We discuss how young professionals can leverage mentorship, continuous learning, and adaptability to thrive in competitive environments.",
     youtubeId: "ffj3Hhq5GC0",
-    spotifyUrl: "https://open.spotify.com",
+    spotifyUrl: "https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link",
     youtubeUrl: "https://www.youtube.com/watch?v=ffj3Hhq5GC0",
   },
   {
@@ -37,7 +37,7 @@ const podcastEpisodes = [
     description:
       "Understanding money management, early saving strategies, and building long-term wealth foundations designed for young Pan-Africans.",
     youtubeId: "pV7A1kKo4oU",
-    spotifyUrl: "https://open.spotify.com",
+    spotifyUrl: "https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link",
     youtubeUrl: "https://www.youtube.com/watch?v=pV7A1kKo4oU",
   },
   {
@@ -49,7 +49,7 @@ const podcastEpisodes = [
     description:
       "Exploring empathy, active listening, and building healthy, lasting relationships across family, work, and community circles.",
     youtubeId: "eoRyFALMn8M",
-    spotifyUrl: "https://open.spotify.com",
+    spotifyUrl: "https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link",
     youtubeUrl: "https://www.youtube.com/watch?v=eoRyFALMn8M",
   },
   {
@@ -61,7 +61,7 @@ const podcastEpisodes = [
     description:
       "How youth-led initiatives can thinking globally while acting locally to solve pressing social challenges and inspire fellow youth.",
     youtubeId: "hbuBphz_zd4",
-    spotifyUrl: "https://open.spotify.com",
+    spotifyUrl: "https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link",
     youtubeUrl: "https://www.youtube.com/watch?v=hbuBphz_zd4",
   },
   {
@@ -73,7 +73,7 @@ const podcastEpisodes = [
     description:
       "Conversations around mental health, coping with pressure, and cultivating emotional resilience in a fast-changing world.",
     youtubeId: "WL61BMFdQLQ&t=2s",
-    spotifyUrl: "https://open.spotify.com",
+    spotifyUrl: "https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link",
     youtubeUrl: "https://www.youtube.com/watch?v=WL61BMFdQLQ&t=2s",
   },
 ];
@@ -101,7 +101,7 @@ const Podcast = () => {
 
           <div className="podcast-hero-actions">
             <a
-              href="https://open.spotify.com"
+              href="https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link"
               target="_blank"
               rel="noopener noreferrer"
               className="podcast-btn-spotify"

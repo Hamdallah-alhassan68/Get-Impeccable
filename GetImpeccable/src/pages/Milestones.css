@@ -94,13 +94,13 @@
 
 .roadmap-content h3 {
   font-size: 1.4rem;
-  color: #274001;
+  color: #111111;
   margin-bottom: 10px;
 }
 
 .roadmap-content p {
   line-height: 1.7;
-  color: #666;
+  color: #111111;
 }
 
 .roadmap-tag {
@@ -277,7 +277,7 @@
 .about-section-text {
   font-size: 1rem;
   line-height: 1.7;
-  color: #6a6a6a;
+  color: #111111;
   max-width: 640px;
   margin: 0 auto;
 }
@@ -335,7 +335,7 @@
 .mission-text {
     font-size: 15px;
     line-height: 1.8;
-    color: #646464;
+    color: #111111;
     max-width: 720px;
     padding: 0 20px;
     margin: auto;
@@ -408,7 +408,7 @@
 
   .roadmap-header p {
     font-size: 0.95rem;
-    color: #666;
+    color: #111111;
   }
 
 

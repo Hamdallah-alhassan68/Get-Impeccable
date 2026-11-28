@@ -1,7 +1,7 @@
 /* GENERAL FOOTER WRAPPER */
 .site-footer {
   width: 100%;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: inherit;
   box-sizing: border-box;
 }
 
@@ -111,7 +111,7 @@
 }
 
 .newsletter-form input::placeholder {
-  color: #8a8a8a;
+  color: #111111;
 }
 
 .newsletter-form button {
@@ -134,7 +134,7 @@
 /* 2. MAIN FOOTER LAYOUT */
 .main-footer {
   background-color: #0d0e11;
-  color: #e0e0e0;
+  color: rgba(255, 255, 255, 0.9);
   padding: 64px 2% 48px;
 }
 
@@ -184,7 +184,7 @@
 }
 
 .footer-col a {
-  color: #a0a0a0;
+  color: rgba(255, 255, 255, 0.9);
   text-decoration: none;
   font-size: 1rem;
   line-height: 1.5;
@@ -228,7 +228,7 @@
 }
 
 .brand-description {
-  color: #a0a0a0;
+  color: rgba(255, 255, 255, 0.82);
   font-size: 1rem;
   line-height: 1.6;
   margin: 0 0 24px 0;
@@ -269,7 +269,7 @@
 
 /* CONTACT INFO SPECIFICS */
 .contact-info p {
-  color: #a0a0a0;
+  color: rgba(255, 255, 255, 0.9);
   font-size: 1rem;
   line-height: 1.7;
   margin: 0 0 12px 0;
@@ -284,7 +284,7 @@
   background-color: #07080a;
   border-top: 1px solid #1a1c22;
   padding: 20px 5%;
-  color: #9aa0a6;
+  color: rgba(255, 255, 255, 0.82);
   font-size: 0.9rem;
 }
 
@@ -388,7 +388,7 @@
 }
 
 .newsletter-msg--error {
-  color: #e05b5b;
+  color: #ffffff;
 }
 
 .newsletter-msg a {

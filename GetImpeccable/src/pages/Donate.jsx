@@ -1,52 +1,48 @@
 import React, { useState } from "react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faSeedling, faEnvelope, faGlobe, faHandshake,faLocationDot, faSquareCheck, faDiamond, faCartShopping, faMicrophone, faBrain, faArrowDown, faShopLock, faXmark, faStar, faGraduationCap, faCampground, faMicrochip, faRocket, faPrescriptionBottleMedical } from '@fortawesome/free-solid-svg-icons'; // or whichever icon you're using
+import { faDiamond, faShopLock, faXmark, faStar } from "@fortawesome/free-solid-svg-icons";
 import "./Contact.css";
 import "./Donate.css";
 import heroImage from "../assets/body2.jpg";
+import imgLearner from "../assets/Apt mind1.jpg";
+import imgCampaign from "../assets/slide1.jpg";
+import imgDelegate from "../assets/Kenya Delegates.jpg";
+import imgTools from "../assets/program1.jpg";
+import imgAiCourse from "../assets/program1.jpg";
+import imgBusinessCourse from "../assets/body2.jpg";
+import imgAptMindCourse from "../assets/Apt mind1.jpg";
+import imgMenstrualKit from "../assets/sdg5.jpg";
 import submitForm from "../utils/api";
-import {
-  IconCap,
-  IconDrop,
-  IconSpeech,
-  IconChip,
-  IconRocket,
-  IconBrain,
-  IconCart,
-  IconGlobe,
-  IconDiamond,
-} from "../component/Icons";
-
 const donationAmounts = [5, 10, 25, 50, 100];
 
 const impactPoints = [
   {
-    icon: faGraduationCap,
+    image: imgLearner,
     title: "Sponsor a Learner",
     text: "$25 puts a young person in a life-changing class for a full program.",
   },
   {
-    icon: faCampground,
+    image: imgCampaign,
     title: "Fund a Campaign",
     text: "Support campaigns like the Annual Menstrual Health Campaign that reach thousands.",
   },
   {
-    icon: faMicrophone,
+    image: imgDelegate,
     title: "Power a Delegate",
     text: "Send a young leader to represent our movement at continental events.",
   },
   {
-    icon: faMicrochip,
+    image: imgTools,
     title: "Build Local Tools",
     text: "Help us produce journals, trackers, and digital resources that participants and young people use daily.",
   },
 ];
 
 const courses = [
-  { title: "AI Fundamentals", cost: "$15", icon: faMicrochip},
-  { title: "Entrepreneurial Minds", cost: "$20", icon: faRocket},
-  { title: "Apt Mind", cost: "$12", icon: faBrain },
-  { title: "Menstrual Health Kit", cost: "$8", icon: faPrescriptionBottleMedical },
+  { title: "AI Fundamentals", cost: "$15", image: imgAiCourse },
+  { title: "Entrepreneurial Minds", cost: "$20", image: imgBusinessCourse },
+  { title: "Apt Mind", cost: "$12", image: imgAptMindCourse },
+  { title: "Menstrual Health Kit", cost: "$8", image: imgMenstrualKit },
 ];
 
 const Donate = () => {
@@ -87,12 +83,10 @@ const Donate = () => {
           </p>
           <div className="about-hero-actions">
             <a href="#give" className="about-btn-primary">Give Now <span aria-hidden="true">→</span></a>
-            <a href="#courses" className="about-btn-outline">Donate to a Course <span aria-hidden="true">→</span></a>
+            
           </div>
           <div className="about-hero-features">
-            <span><FontAwesomeIcon icon={faCartShopping}  className="icons"/> Every amount counts</span>
-            <span><FontAwesomeIcon icon={faGlobe}  className="icons"/>Pan-African impact</span>
-            <span><FontAwesomeIcon icon={faSeedling}  className="icons"/> Growth is default</span>
+
           </div>
         </div>
       </section>
@@ -100,17 +94,15 @@ const Donate = () => {
       {/* ================= 2. IMPACT ================= */}
       <section className="dn-section dn-section-white">
         <div className="gi-header">
-          <span className="gi-eyebrow">Your impact</span>
+
           <h2 className="gi-title">What Your Gift Does</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">
-            Ordinary giving, extraordinary outcomes.
-          </p>
+          
         </div>
         <div className="dn-impact-grid">
           {impactPoints.map((p) => (
             <div className="dn-impact-card" key={p.title}>
-              <span aria-hidden="true"><FontAwesomeIcon icon={p.icon} /></span>
+              <img src={p.image} alt="" loading="lazy" />
               <h3>{p.title}</h3>
               <p>{p.text}</p>
             </div>
@@ -165,7 +157,7 @@ const Donate = () => {
                   <input id="name" name="name" type="text" placeholder="Your full name" />
                 </div>
                 <div className="dn-form-group">
-                  <label htmlFor="email">Email Address <FontAwesomeIcon icon={faStar}  className="icons"/></label>
+                  <label htmlFor="email">Email Address</label>
                   <input id="email" name="email" type="email" required placeholder="you@example.com" />
                 </div>
               </div>
@@ -182,41 +174,14 @@ const Donate = () => {
                 Pledge ${amount} {frequency === "monthly" ? "Monthly" : "One-time"}
               </button>
               <p className="dn-secure">
-                <FontAwesomeIcon icon={faShopLock}  className="icons"/> Your details are safe. We use them only to complete your gift to Get Impeccable.
+               Your details are safe. We use them only to complete your gift to Get Impeccable.
               </p>
             </form>
           )}
         </div>
       </section>
 
-      {/* ================= 4. DONATE TO A COURSE ================= */}
-      <section className="dn-section dn-section-white" id="courses">
-        <div className="gi-header">
-          <span className="gi-eyebrow">Sponsor a learner</span>
-          <h2 className="gi-title">Donate to a Course</h2>
-          <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">
-            Choose a course to sponsor — we will place your gift where it is needed most.
-          </p>
-        </div>
-        <div className="dn-course-grid">
-          {courses.map((c) => (
-            <button
-              key={c.title}
-              type="button"
-              className={`dn-course-card ${cause === c.title ? "active" : ""}`}
-              onClick={() => {
-                setCause(c.title);
-                document.getElementById("give").scrollIntoView({ behavior: "smooth" });
-              }}
-            >
-              <span aria-hidden="true"><FontAwesomeIcon icon={c.icon} /></span>
-              <strong>{c.title}</strong>
-              <small>{c.cost} per learner</small>
-            </button>
-          ))}
-        </div>
-      </section>
+      
     </>
   );
 };

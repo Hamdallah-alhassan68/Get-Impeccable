@@ -144,7 +144,7 @@ const Navbar = () => {
               <div className={`nav-dropdown-menu ${dropdownOpen === 'get-involved' ? 'open' : ''}`}>
                 <Link to="/partner" className="nav-dropdown-item" onClick={closeMenus}>Partner With Us</Link>
                 <Link to="/delegate" className="nav-dropdown-item" onClick={closeMenus}>Become a Delegate</Link>
-                <Link to="/classes" className="nav-dropdown-item" onClick={closeMenus}>Take a Class</Link>
+               
               </div>
             </div>
 

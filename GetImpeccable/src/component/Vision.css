@@ -15,7 +15,7 @@
 }
 
 #ostory h2.title {
-    color: #274001;
+    color: #111111;
 }
 
 #ostory h2 {
@@ -41,7 +41,7 @@
 .mission-text {
     font-size: 15px;
     line-height: 1.8;
-    color: #646464;
+    color: #111111;
     max-width: 720px;
     padding: 0 20px;
     margin: auto;
@@ -52,14 +52,14 @@
 
 .aboutus-heading h1 {
   font-size: 40px;
-  color: #274001;
+  color: #111111;
   margin-bottom: 15px;
   font-weight: 700;
 }
 
 .aboutus-heading p {
   font-size: 16px;
-  color: #555;
+  color: #111111;
   line-height: 1.7;
 }
 
@@ -106,7 +106,7 @@
 
 .about-box h2 {
   font-size: 27px;
-  color: #274001;
+  color: #111111;
   margin: 25px 20px 15px;
   font-weight: 700;
 }
@@ -115,7 +115,7 @@
 
 .about-box p {
   font-size: 16px;
-  color: #555;
+  color: #111111;
   line-height: 1.8;
   margin: 0 20px 20px;
   flex-grow: 1;
@@ -125,7 +125,7 @@
 
 .about-box i {
   font-size: 30px;
-  color: #ff9900;
+  color: #DDA112;
   margin-left: 20px;
   cursor: pointer;
   transition: 0.3s;

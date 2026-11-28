@@ -1,14 +1,8 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faCircleDollarToSlot, faDiamond, faFaceGrinStars, faHandshake } from '@fortawesome/free-solid-svg-icons'; // or whichever icon you're using
+import { faCircleDollarToSlot, faDiamond, faFaceGrinStars, faHandshake, faBookOpen } from '@fortawesome/free-solid-svg-icons';
 import { Link } from "react-router-dom";
 import "./Popup.css";
-import {
-  IconDiamond,
-  IconBell,
-  IconHandshake,
-  IconCap,
-} from "./Icons";
 
 const PopupContext = createContext({ openPopup: () => {}, closePopup: () => {} });
 
@@ -53,6 +47,15 @@ const POPUP_CONFIG = {
     tone: "celebrate",
     actionLabel: "Join the Ghana Launch",
     actionTo: "/opportunities",
+  },
+  "book-launch": {
+    badge: "Coming Soon",
+    title: "Get Ready for Our Book Launch",
+    text:
+      "A new book from Get Impeccable is on the way. Contact our team to learn more about the launch.",
+    tone: "celebrate",
+    actionLabel: "Contact Our Team",
+    actionTo: "/contact",
   },
 };
 
@@ -117,6 +120,7 @@ export function QuickActions() {
   const { openPopup } = usePopup();
   const items = [
     { type: "incoming", label: "Ghana Launch", icon: faDiamond },
+    { type: "book-launch", label: "Book Launch", icon: faBookOpen },
     { type: "opportunities", label: "Opportunities", icon: faFaceGrinStars},
     { type: "partner", label: "Partner With Us", icon: faHandshake},
     { type: "donate", label: "Donate to a Course", icon: faCircleDollarToSlot},

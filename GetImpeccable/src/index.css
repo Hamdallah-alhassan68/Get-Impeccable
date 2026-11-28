@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap");
+
+html {
+  font-size: 17px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Nunito", sans-serif;
+  font-size: 1rem;
+  color: #111111;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.about-hero .about-btn-primary,
+.about-hero .about-btn-outline,
+.hero-slider-section .btn-primary-gold,
+.hero-slider-section .btn-secondary-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  box-sizing: border-box;
+  padding: 12px 26px;
+  border: 1px solid #DDA112;
+  border-radius: 8px;
+  background: #DDA112;
+  color: #111111;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.about-hero .about-btn-primary:hover,
+.about-hero .about-btn-outline:hover,
+.hero-slider-section .btn-primary-gold:hover,
+.hero-slider-section .btn-secondary-outline:hover {
+  border-color: #ffd52e;
+  background: #ffd52e;
+  color: #111111;
+  transform: translateY(-2px);
+}
+
+.about-hero .about-btn-primary:focus-visible,
+.about-hero .about-btn-outline:focus-visible,
+.hero-slider-section .btn-primary-gold:focus-visible,
+.hero-slider-section .btn-secondary-outline:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-hero .about-btn-primary,
+  .about-hero .about-btn-outline,
+  .hero-slider-section .btn-primary-gold,
+  .hero-slider-section .btn-secondary-outline {
+    transition: none;
+  }
+}

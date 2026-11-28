@@ -22,7 +22,6 @@ const Team = () => {
   return (
     <section className="team-page">
       <div className="team-page-header">
-        <span className="team-page-eyebrow">Our people</span>
         <h1 className="team-page-title">Meet Our Team</h1>
         <span className="team-page-underline" aria-hidden="true"></span>
         <p className="team-page-text">
@@ -51,7 +50,7 @@ const Team = () => {
 
       <div className="team-grid">
         {visibleMembers.map((member) => (
-          <TeamCard key={member.name} member={member} onSelect={setSelected} />
+          <TeamCard key={`${member.country}-${member.name}`} member={member} onSelect={setSelected} />
         ))}
       </div>
 

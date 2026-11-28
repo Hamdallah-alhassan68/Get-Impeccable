@@ -3,41 +3,45 @@ import { Link } from "react-router-dom";
 import './Testimonial.css';
 import testimonials from "../data/testimonials";
 
-/* Home section preview — show only the first 3. */
-const preview = testimonials.slice(0, 3);
+/* Home section preview — show the first four stories. */
+const preview = testimonials.slice(0, 4);
 
 const Testimonials = () => {
   return (
     <section className="testimonials" id="testimonials">
 
       <div className="testimonial-header">
-        <span className="testimonial-eyebrow">Testimonials</span>
-        <h2>Voices of Impact</h2>
+        
+        <h2>Testimonials</h2>
         <span className="line" aria-hidden="true"></span>
-        <p>
-          Hear from participants, volunteers, and community members
-          whose lives have been positively influenced through
-          Get Impeccable initiatives.
-        </p>
+       
       </div>
 
       <div className="testimonial-grid">
         {preview.map((t) => (
-          <article className="testimonial-card" key={t.name}>
-            <blockquote className="testimonial-quote">
-              <p>"{t.quote}"</p>
-            </blockquote>
-            <footer className="testimonial-author">
-              <img
-                src={t.image}
-                alt={`Portrait of ${t.name}`}
-                loading="lazy"
-              />
-              <div>
-                <h4>{t.name}</h4>
-                <span>{t.role}</span>
+          <article className="testimonial-card" key={t.name} tabIndex={0}>
+            <div className="testimonial-card-inner">
+              <div className="testimonial-card-face testimonial-card-front">
+                <blockquote className="testimonial-quote">
+                  <p>"{t.quote}"</p>
+                </blockquote>
+                <footer className="testimonial-author">
+                  <h4>{t.name}</h4>
+                  <span>{t.role}</span>
+                </footer>
               </div>
-            </footer>
+              <div className="testimonial-card-face testimonial-card-back">
+                <img
+                  src={t.image}
+                  alt={`Portrait of ${t.name}`}
+                  loading="lazy"
+                />
+                <div className="testimonial-back-caption">
+                  <h4>{t.name}</h4>
+                  <span>{t.role}</span>
+                </div>
+              </div>
+            </div>
           </article>
         ))}
       </div>

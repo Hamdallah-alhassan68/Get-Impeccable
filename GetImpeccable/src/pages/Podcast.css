@@ -60,7 +60,7 @@
 .podcast-hero-description {
   font-size: 1.1rem;
   line-height: 1.6;
-  color: #e0e0e0;
+  color: #111111;
   max-width: 680px;
   margin: 0 auto 32px auto;
 }
@@ -156,7 +156,7 @@
 
 .podcast-section-text {
   font-size: 1rem;
-  color: #666666;
+  color: #111111;
   line-height: 1.6;
 }
 
@@ -283,7 +283,7 @@
 
 .podcast-date {
   font-size: 0.78rem;
-  color: #888888;
+  color: #111111;
 }
 
 .podcast-card-title {
@@ -296,7 +296,7 @@
 
 .podcast-card-desc {
   font-size: 0.88rem;
-  color: #666666;
+  color: #111111;
   line-height: 1.55;
   margin-bottom: 20px;
   flex-grow: 1;
@@ -331,7 +331,7 @@
 
 .podcast-card-btn.spotify {
   background-color: rgba(29, 185, 84, 0.1);
-  color: #1db954;
+  color: #DDA112;
 }
 
 .podcast-card-btn.spotify:hover {
@@ -341,7 +341,7 @@
 
 .podcast-card-btn.youtube {
   background-color: rgba(255, 0, 0, 0.1);
-  color: #ff0000;
+  color: #111111;
 }
 
 .podcast-card-btn.youtube:hover {
@@ -417,7 +417,7 @@
 
 .podcast-modal-info p {
   font-size: 0.9rem;
-  color: #cccccc;
+  color: #111111;
   line-height: 1.5;
   margin: 0;
 }

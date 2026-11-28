@@ -16,9 +16,9 @@ const Partners = () => {
     return ( 
     <section className="partners-section"> 
     <div className="partners-header"> 
-        <span>OUR PARTNERS</span> 
-        <h2> Together, We <strong>Make an Impact</strong> 
-        </h2> <p> We are grateful to the organizations and institutions that support our journey. </p> </div> 
+       
+        <h2> Our<strong>Partners</strong> 
+        </h2>  </div> 
         <div className="partners-marquee"> 
             <div className="partners-track"> 
                 {/* First set */} 

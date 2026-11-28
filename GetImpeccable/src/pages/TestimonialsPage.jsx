@@ -25,13 +25,9 @@ const TestimonialsPage = () => {
           </p>
           <div className="about-hero-actions">
             <a href="#stories" className="about-btn-primary">Read Their Stories <span aria-hidden="true">→</span></a>
-            <Link to="/opportunities" className="about-btn-outline">Become a Story <span aria-hidden="true">→</span></Link>
+            
           </div>
-          <div className="about-hero-features">
-            <span><FontAwesomeIcon icon={faCircleUser} /> {testimonials.length}+ stories</span>
-            <span><FontAwesomeIcon icon={faGlobe} className="icons" />  Pan-African</span>
-            <span><FontAwesomeIcon icon={faSeedling} className="icons"/>  Real growth</span>
-          </div>
+         
         </div>
       </section>
 
@@ -41,28 +37,34 @@ const TestimonialsPage = () => {
           <span className="testimonial-eyebrow">Testimonials</span>
           <h2>Every Story Matters</h2>
           <span className="line" aria-hidden="true"></span>
-          <p>
-            Each story below is a reminder of why we do what we do.
-          </p>
+          
         </div>
 
         <div className="testimonial-grid tp-grid">
           {testimonials.map((t) => (
-            <article className="testimonial-card" key={t.name}>
-              <blockquote className="testimonial-quote">
-                <p>"{t.quote}"</p>
-              </blockquote>
-              <footer className="testimonial-author">
-                <img
-                  src={t.image}
-                  alt={`Portrait of ${t.name}`}
-                  loading="lazy"
-                />
-                <div>
-                  <h4>{t.name}</h4>
-                  <span>{t.role}</span>
+            <article className="testimonial-card" key={t.name} tabIndex={0}>
+              <div className="testimonial-card-inner">
+                <div className="testimonial-card-face testimonial-card-front">
+                  <blockquote className="testimonial-quote">
+                    <p>"{t.quote}"</p>
+                  </blockquote>
+                  <footer className="testimonial-author">
+                    <h4>{t.name}</h4>
+                    <span>{t.role}</span>
+                  </footer>
                 </div>
-              </footer>
+                <div className="testimonial-card-face testimonial-card-back">
+                  <img
+                    src={t.image}
+                    alt={`Portrait of ${t.name}`}
+                    loading="lazy"
+                  />
+                  <div className="testimonial-back-caption">
+                    <h4>{t.name}</h4>
+                    <span>{t.role}</span>
+                  </div>
+                </div>
+              </div>
             </article>
           ))}
         </div>

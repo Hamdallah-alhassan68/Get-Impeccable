@@ -44,7 +44,7 @@ body {
 }
 
 .testimonial-header p {
-  color: #6a6a6a;
+  color: #111111;
   font-size: 1.rem;
   line-height: 1.7;
   margin: 0;
@@ -59,48 +59,70 @@ body {
   margin: 0 auto;
 }
 
-/* CARD */
+/* Flip cards show the story first and reveal the portrait on hover or focus. */
 .testimonial-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  background: #ffffff;
-  border-radius: 18px;
-  padding: 26px 24px;
-  box-shadow:
-    0 1px 2px rgba(20, 20, 20, 0.06),
-    0 10px 22px rgba(20, 20, 20, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 340px;
+  min-width: 0;
+  perspective: 1000px;
+  outline: none;
 }
 
-/* Decorative gold quote glyph */
-.testimonial-card::before {
+.testimonial-card:focus-visible {
+  outline: 3px solid #DDA112;
+  outline-offset: 4px;
+  border-radius: 18px;
+}
+
+.testimonial-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.testimonial-card:hover .testimonial-card-inner,
+.testimonial-card:focus .testimonial-card-inner,
+.testimonial-card:focus-within .testimonial-card-inner {
+  transform: rotateY(180deg);
+}
+
+.testimonial-card-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow: 0 8px 22px rgba(20, 20, 20, 0.12);
+}
+
+.testimonial-card-front {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 24px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.testimonial-card-front::before {
   content: "❞";
   position: absolute;
   top: 14px;
   right: 18px;
+  color: rgba(221, 161, 18, 0.35);
   font-size: 46px;
   line-height: 1;
-  font-family: Georgia, 'Times New Roman', serif;
   font-weight: 700;
-  color: rgba(221, 161, 18, 0.28);
 }
 
-.testimonial-card:hover {
-  transform: translateY(-8px);
-  box-shadow:
-    0 2px 4px rgba(20, 20, 20, 0.08),
-    0 18px 34px rgba(20, 20, 20, 0.14);
-}
-
-/* QUOTE */
 .testimonial-quote {
   margin: 0;
   padding: 0;
 }
 
 .testimonial-quote p {
-  color: #4a4a4a;
+  color: #111111;
   font-size: 0.95rem;
   line-height: 1.75;
   font-style: italic;
@@ -109,37 +131,67 @@ body {
   text-align: left;
 }
 
-/* AUTHOR (avatar + name pinned to the card bottom) */
 .testimonial-author {
+  position: relative;
+  z-index: 1;
   display: flex;
-  align-items: center;
-  gap: 12px;
+  flex-direction: column;
+  gap: 3px;
   margin-top: auto;
-  padding: 16px 0 0 0;
-  border-top: 1px solid rgba(39, 64, 1, 0.15);
+  padding-top: 16px;
+  border-top: 1px solid rgba(221, 161, 18, 0.35);
 }
 
-.testimonial-author img {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid #DDA112;
-  box-shadow: 0 3px 8px rgba(221, 161, 18, 0.25);
-  flex-shrink: 0;
-}
-
-.testimonial-author h4 {
-  color: #274001;
+.testimonial-author h4,
+.testimonial-back-caption h4 {
+  color: #111111;
   font-size: 1rem;
   font-weight: 800;
-  margin: 0 0 2px 0;
+  margin: 0;
 }
 
 .testimonial-author span {
-  color: #8a8a8a;
-  font-size: 0.8rem;
+  color: #111111;
+  font-size: 0.85rem;
+}
+
+.testimonial-card-back {
+  transform: rotateY(180deg);
+  background: #0d0e11;
+}
+
+.testimonial-card-back img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   display: block;
+}
+
+.testimonial-card-back::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.88));
+}
+
+.testimonial-back-caption {
+  position: absolute;
+  z-index: 1;
+  right: 20px;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.testimonial-back-caption h4,
+.testimonial-back-caption span {
+  color: #ffffff;
+}
+
+.testimonial-back-caption span {
+  font-size: 0.88rem;
 }
 
 /* BUTTON */
@@ -175,7 +227,7 @@ body {
 }
 
 .testimonial-btn a:focus-visible {
-  outline: 3px solid #274001;
+  outline: 3px solid #111111;
   outline-offset: 2px;
 }
 
@@ -199,5 +251,11 @@ body {
   .testimonial-grid {
     grid-template-columns: 1fr;
     max-width: 460px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-card-inner {
+    transition: none;
   }
 }

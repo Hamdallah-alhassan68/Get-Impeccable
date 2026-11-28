@@ -1,25 +1,19 @@
 import React, { useState } from "react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faSeedling, faEnvelope, faGlobe, faHandshake,faLocationDot, faSquareCheck, faDiamond, faCartShopping, faMicrophone, faBrain, faArrowDown, faShopLock, faXmark, faStar, faGraduationCap, faCampground, faMicrochip, faRocket, faBook, faComment, faFaceGrinStars, faDiagramSuccessor, faBell } from '@fortawesome/free-solid-svg-icons'; // or whichever icon you're using
+import { faLocationDot, faXmark, faBell } from "@fortawesome/free-solid-svg-icons";
 import "./Opportunities.css";
 import heroImage from "../assets/Kenya Delegates.jpg";
+import imgDelegate from "../assets/slide1.jpg";
+import ghanaFlag from "../assets/ghana-flag.svg";
+import imgFacilitator from "../assets/body1.jpg";
+import imgCampaign from "../assets/sdg5.jpg";
+import imgEntrepreneurship from "../assets/body2.jpg";
+import imgPodcast from "../assets/slide2.jpg";
 import submitForm from "../utils/api";
-import {
-  IconMic,
-  IconHandshake,
-  IconBook,
-  IconSpeech,
-  IconPin,
-  IconCap,
-  IconDiamond,
-  IconRocket,
-  IconBell,
-  IconGlobe,
-} from "../component/Icons";
 
 const openings = [
   {
-    icon: faMicrophone,
+    image: imgDelegate,
     title: "Become a Delegate",
     location: "Kenya · Cameroon",
     type: "Apply",
@@ -28,7 +22,7 @@ const openings = [
     text: "Represent Get Impeccable at events and grow your leadership.",
   },
   {
-    icon: faHandshake,
+    image: ghanaFlag,
     title: "Ghana Launch Partners",
     location: "Ghana",
     type: "Apply",
@@ -37,7 +31,7 @@ const openings = [
     text: "We are coming to Ghana — partner with us to co-create the launch.",
   },
   {
-    icon: faBook,
+    image: imgFacilitator,
     title: "Class Facilitators",
     location: "Remote / Online",
     type: "Apply",
@@ -46,7 +40,7 @@ const openings = [
     text: "Facilitate AI, entrepreneurship, or communication classes for youth.",
   },
   {
-    icon: faComment,
+    image: imgCampaign,
     title: "Campaign Volunteers",
     location: "Pan-African",
     type: "Apply",
@@ -58,21 +52,21 @@ const openings = [
 
 const upcoming = [
   {
-    icon: faFaceGrinStars,
+    image: ghanaFlag,
     badge: "Coming to",
     title: "Ghana",
     text: "Launching delegates, partners, and programs in Ghana — the start of our West African expansion.",
     when: "This year",
   },
   {
-    icon: faDiagramSuccessor,
+    image: imgEntrepreneurship,
     badge: "Next cohort",
     title: "Entrepreneurial Minds",
     text: "Applications open soon for the next entrepreneur cohort across three countries.",
     when: "Soon",
   },
   {
-    icon: faMicrophone,
+    image: imgPodcast,
     badge: "New season",
     title: "SemaTu Show",
     text: "A brand new episode season drops soon — subscribe so you don't miss it.",
@@ -112,32 +106,26 @@ const Opportunities = () => {
             our newest programs — including our exciting launch in Ghana.
           </p>
           <div className="about-hero-actions">
-            <a href="#openings" className="about-btn-primary">See Openings <span aria-hidden="true">→</span></a>
-            <a href="#notify" className="about-btn-outline">Notify Me <span aria-hidden="true">→</span></a>
+            <a href="#openings" className="about-btn-primary">Notify me <meta /> <span aria-hidden="true">→</span></a>
+            
           </div>
-          <div className="about-hero-features">
-            <span><FontAwesomeIcon icon={faDiamond}  className="icons"/> Openings now</span>
-            <span><FontAwesomeIcon icon={faRocket}  className="icons"/> Incoming programs</span>
-            <span><FontAwesomeIcon icon={faFaceGrinStars}  className="icons"/> Ghana launch</span>
-          </div>
+          
         </div>
       </section>
 
       {/* ================= 2. CURRENT OPENINGS ================= */}
       <section className="op-section op-section-white" id="openings">
         <div className="gi-header">
-          <span className="gi-eyebrow">Apply today</span>
+
           <h2 className="gi-title">Current Opportunities</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">
-            Roles and programs that are open right now.
-          </p>
+          
         </div>
         <div className="op-openings-grid">
           {openings.map((o) => (
             <article className="op-opening-card" key={o.title}>
               <span className="op-tag">{o.tag}</span>
-              <span className="op-card-icon" aria-hidden="true"><FontAwesomeIcon icon={o.icon} /></span>
+              <img className="op-card-image" src={o.image} alt="" loading="lazy" />
               <h3>{o.title}</h3>
               <p>{o.text}</p>
               <div className="op-meta"><FontAwesomeIcon icon={faLocationDot}  className="icons"/>  {o.location}</div>
@@ -150,19 +138,17 @@ const Opportunities = () => {
       {/* ================= 3. INCOMING PROGRAMS (EXCITING) ================= */}
       <section className="op-section op-section-dark" id="upcoming">
         <div className="gi-header">
-          <span className="gi-eyebrow op-eyebrow-light">Something exciting is coming</span>
+          
           <h2 className="gi-title gi-title-on-dark">Incoming Programs</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext gi-subtext-on-dark">
-            Be the first to know — big things are on the way.
-          </p>
+          
         </div>
         <div className="op-upcoming-grid">
           {upcoming.map((u) => (
             <article className="op-upcoming-card" key={u.title}>
               <span className="op-upcoming-badge">{u.badge} {u.when}</span>
               <div className="op-upcoming-row">
-                <span className="op-upcoming-emoji" aria-hidden="true"><FontAwesomeIcon icon={u.icon} /></span>
+                <img className="op-upcoming-image" src={u.image} alt="" loading="lazy" />
                 <div>
                   <h3>{u.title}</h3>
                   <p>{u.text}</p>
@@ -176,12 +162,10 @@ const Opportunities = () => {
       {/* ================= 4. NOTIFY ME ================= */}
       <section className="op-section op-section-gold" id="notify">
         <div className="gi-header">
-          <span className="gi-eyebrow">Don't miss out</span>
+
           <h2 className="gi-title">Get Notified</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">
-            Leave your details and we will ping you when new opportunities open.
-          </p>
+          
         </div>
         <div className="op-notify-wrap">
           {status === "ok" ? (
@@ -199,7 +183,7 @@ const Opportunities = () => {
                   <input id="name" name="name" type="text" placeholder="Your full name" />
                 </div>
                 <div className="op-form-group">
-                  <label htmlFor="email">Email Address <FontAwesomeIcon icon={faStar}  className="icons"/> </label>
+                  <label htmlFor="email">Email Address  </label>
                   <input id="email" name="email" type="email" required placeholder="you@example.com" />
                 </div>
               </div>

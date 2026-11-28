@@ -2,17 +2,14 @@ import React, { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faDiamond,
-  faMicrophone,
-  faPersonBurst,
-  faStar,
-  faBuildingColumns,
-  faHandshake,
   faXmark,
-  faGlobe,
-  faSeedling,
 } from "@fortawesome/free-solid-svg-icons";
 import "./Partner.css";
 import heroImage from "../assets/body2.jpg";
+import imgCorporate from "../assets/slide1.jpg";
+import imgInstitutional from "../assets/slide2.jpg";
+import imgResources from "../assets/body1.jpg";
+import imgMedia from "../assets/Kenya Delegates.jpg";
 import submitForm from "../utils/api";
 
 const partnershipTypes = [
@@ -25,22 +22,22 @@ const partnershipTypes = [
 
 const ways = [
   {
-    icon: faHandshake,
+    image: imgCorporate,
     title: "Corporate Sponsorship",
     text: "Fund programs, events, and delegations — and get your brand in front of thousands of young leaders across the continent.",
   },
   {
-    icon: faBuildingColumns,
+    image: imgInstitutional,
     title: "Institutional Partnership",
     text: "Collaborate on research, curriculum, and joint initiatives that directly shape the skills of tomorrow's workforce.",
   },
   {
-    icon: faSeedling,
+    image: imgResources,
     title: "In-Kind & Resources",
     text: "Offer venues, tools, software, or mentorship time that helps our programs reach more young people.",
   },
   {
-    icon: faMicrophone,
+    image: imgMedia,
     title: "Media & Amplification",
     text: "Feature youth voices, co-create content, and help us spread stories of growth, grit, and possibility.",
   },
@@ -86,31 +83,24 @@ const Partner = () => {
           </p>
           <div className="about-hero-actions">
             <a href="#apply" className="about-btn-primary">Apply to Partner <span aria-hidden="true">→</span></a>
-            <a href="mailto:getimpeccable.organize@gmail.com" className="about-btn-outline">Talk to Us <span aria-hidden="true">→</span></a>
+
           </div>
-          <div className="about-hero-features">
-            <span><FontAwesomeIcon icon={faGlobe} className="icons"/> Pan-African</span>
-            <span><FontAwesomeIcon icon={faPersonBurst} className="icons"/> Impact-driven</span>
-            <span><FontAwesomeIcon icon={faSeedling} className="icons"/> Growth default</span>
-          </div>
+          
         </div>
       </section>
 
       {/* ================= 2. WAYS TO PARTNER ================= */}
       <section className="gi-section gi-section-light">
         <div className="gi-header">
-          <span className="gi-eyebrow">How we collaborate</span>
+
           <h2 className="gi-title">Ways to Partner With Us</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">There is room for every kind of partner.</p>
+        
         </div>
-        <div className="gi-grid gi-grid-4">
+        <div className="partner-ways-grid">
           {ways.map((w) => (
-            <article className="gi-card" key={w.title}>
-              {/* ✅ FIXED: Passed w.icon to FontAwesomeIcon component */}
-              <span className="gi-card-icon" aria-hidden="true">
-                <FontAwesomeIcon icon={w.icon} />
-              </span>
+            <article className="partner-way-card" key={w.title}>
+              <img className="partner-way-image" src={w.image} alt="" loading="lazy" />
               <h3>{w.title}</h3>
               <p>{w.text}</p>
             </article>
@@ -121,12 +111,10 @@ const Partner = () => {
       {/* ================= 3. WHY PARTNER ================= */}
       <section className="gi-section gi-section-dark">
         <div className="gi-header">
-          <span className="gi-eyebrow gi-eyebrow-dark">The opportunity</span>
+
           <h2 className="gi-title gi-title-light">Why Partner With Us?</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext gi-subtext-light">
-            When you invest in young Africans, the whole continent grows.
-          </p>
+          
         </div>
         <ul className="gi-check-list">
           {reasons.map((r) => (
@@ -142,12 +130,10 @@ const Partner = () => {
       <section className="gi-section gi-section-form" id="apply">
         <div className="gi-form-wrap">
           <div className="gi-header">
-            <span className="gi-eyebrow gi-eyebrow-dark">Apply today</span>
+          
             <h2 className="gi-title gi-title-light">Become a Partner</h2>
             <span className="gi-underline" aria-hidden="true"></span>
-            <p className="gi-subtext gi-subtext-light">
-              Fill in the form and our partnerships team will get back to you.
-            </p>
+           
           </div>
           {submitted ? (
             <div className="gi-success" role="status">
@@ -186,7 +172,7 @@ const Partner = () => {
                 </div>
               </div>
               <div className="gi-form-group">
-                <label htmlFor="message">How would you like to partner? <FontAwesomeIcon icon={faStar} className="icons"/></label>
+                <label htmlFor="message">How would you like to partner?</label>
                 <textarea id="message" name="message" rows="5" required placeholder="Tell us about your goals, resources, or ideas..."></textarea>
               </div>
               {formError && (

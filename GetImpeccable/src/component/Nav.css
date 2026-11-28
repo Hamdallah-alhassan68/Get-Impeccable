@@ -4,11 +4,12 @@
   --dark-text: #1A1A1A;
   --light-text: #666666;
   --white: #FFFFFF;
-  --font-family: 'Inter', sans-serif; /* Adjust to match your project font */
+  --font-family: 'Nunito', sans-serif;
 }
 
 .navbar-header {
   width: 100%;
+  box-sizing: border-box;
   background-color: black;
   box-shadow: 0 2px 10px rgba(223, 223, 223, 0.05);
   position: sticky;
@@ -21,6 +22,7 @@
 
 .navbar-container {
   width: 100%;
+  box-sizing: border-box;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -72,6 +74,35 @@
   display: flex;
   justify-content: space-between;
   gap: 30px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 1101px) and (max-width: 1250px) {
+  .navbar-container {
+    padding: 0 18px;
+  }
+
+  .logoimg {
+    width: 76px;
+  }
+
+  .navbar-right {
+    gap: 18px;
+  }
+
+  .navbar-links {
+    gap: 18px;
+  }
+
+  .nav-item,
+  .nav-dropdown-toggle {
+    font-size: 17px;
+  }
+
+  .cta-button {
+    padding: 9px 16px;
+    font-size: 17px;
+  }
 }
 
 .nav-item {
@@ -226,7 +257,7 @@
 
 /* --- Responsive Media Queries --- */
 /* --- Responsive Media Queries --- */
-@media (max-width: 992px) {
+@media (max-width: 1100px) {
   .navbar-container {
     width: 100%;
     justify-content: space-between;
