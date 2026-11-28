@@ -1,15 +1,5 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { 
-  faSeedling, 
-  faHandshake, 
-  faTrophy, 
-  faRocket, 
-  faChildren, 
-  faPersonBurst, 
-  faEarthAfrica 
-} from '@fortawesome/free-solid-svg-icons';
 import "./About.css";
 import Vision from "../component/Vision";
 import TeamCard from "../component/TeamCard";
@@ -29,17 +19,20 @@ const featuredTeam = teamMembers.slice(0, 3);
 
 const pillars = [
   {
-    icon: faSeedling,
-    title: "Career Readineness",
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=960&q=85",
+    imageAlt: "Young professionals collaborating around a table",
+    title: "Career Readiness",
     text: "Through the Career Accelerator Academy, participants undertake a structured journey from self-discovery and career definition to practical application, industry immersion, entrepreneurial thinking and successful workforce transition.",
   },
   {
-    icon: faHandshake,
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=960&q=85",
+    imageAlt: "A person building digital skills with a laptop",
     title: "Digital Readiness",
     text: "Through the Digital Unite flagship program, we bridge the digital divide by equipping participants with essential digital skills, tools, and competencies needed to thrive, remain productive, and compete in today's technology-driven world of work",
   },
   {
-    icon: faTrophy,
+    image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=960&q=85",
+    imageAlt: "An artist painting on a canvas",
     title: "Creative Empowerment",
     text: "Through Artistic Impacts, we empower young creatives with the skills, exposure, and opportunities needed to grow their artistic talents, express their creativity, and build sustainable careers in the creative industry",
   }
@@ -121,18 +114,19 @@ const About = () => {
           <h2 className="about-section-title">Our Core Pillars</h2>
           
           <span className="about-underline" aria-hidden="true"></span>
-          <p className="about-section-text">
-            Everything we do is built on three pillars of growth that guide young
-            people toward their desired career.
-          </p>
+          
         </div>
 
         <div className="about-pillars-grid">
           {pillars.map((pillar) => (
             <article className="about-pillar-card" key={pillar.title}>
-              <span className="about-pillar-icon" aria-hidden="true">
-                <FontAwesomeIcon icon={pillar.icon} />
-              </span>
+              <img
+                className="about-pillar-image"
+                src={pillar.image}
+                alt={pillar.imageAlt}
+                loading="lazy"
+                decoding="async"
+              />
               <h3>{pillar.title}</h3>
               <p>{pillar.text}</p>
             </article>

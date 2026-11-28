@@ -233,17 +233,21 @@
 
 .about-pillars-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 26px;
-  max-width: 1200px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 28px;
+  width: 100%;
+  max-width: 1120px;
   margin: 0 auto;
 }
 
 .about-pillar-card {
+  min-width: 0;
+  overflow: hidden;
   background: #fdfbf7;
   border: 1px solid rgba(221, 161, 18, 0.28);
-  border-radius: 16px;
-  padding: 28px 22px;
+  border-radius: 18px;
+  padding: 0 0 28px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -257,30 +261,29 @@
   box-shadow: 0 12px 24px rgba(221, 161, 18, 0.18);
 }
 
-.about-pillar-icon {
-  width: 62px;
-  height: 62px;
-  border-radius: 50%;
-  background: rgba(221, 161, 18, 0.12);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 28px;
-  margin-bottom: 18px;
+.about-pillar-image {
+  display: block;
+  width: 100%;
+  height: 210px;
+  flex: 0 0 210px;
+  object-fit: cover;
 }
 
 .about-pillar-card h3 {
-  font-size: 1.05rem;
+  margin: 24px 24px 12px;
+  font-size: 1.2rem;
   font-weight: 800;
   color: #111111;
-  margin: 0 0 10px 0;
+  line-height: 1.35;
 }
 
 .about-pillar-card p {
-  font-size: 0.87rem;
-  line-height: 1.6;
-  color: #111111;
+  flex: 1;
   margin: 0;
+  padding: 0 28px;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #111111;
 }
 
 /* ---------- 4. SDGs ---------- */
@@ -453,6 +456,7 @@
 @media (max-width: 1100px) {
   .about-pillars-grid {
     grid-template-columns: repeat(2, 1fr);
+    max-width: 800px;
   }
 }
 
@@ -505,10 +509,22 @@
 
   .about-pillars-grid {
     grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+
+  .about-pillar-image {
+    height: 230px;
+    flex-basis: 230px;
   }
 
   .about-sdg-card {
     flex: 0 0 100%;
     max-width: 420px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .about-pillar-card {
+      transition: none;
+    }
   }
 }
