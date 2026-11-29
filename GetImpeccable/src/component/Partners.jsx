@@ -2,13 +2,11 @@ import React from "react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSeedling, faEnvelope, faGlobe, faHandshake,faLocationDot, faSquareCheck, faDiamond, faCartShopping, faMicrophone, faBrain, faArrowDown, faShopLock, faXmark, faStar, faGraduationCap, faCampground, faMicrochip, faRocket, faBook, faComment, faFaceGrinStars, faDiagramSuccessor, faBell } from '@fortawesome/free-solid-svg-icons'; // or whichever icon you're using
 import "./Partners.css"; 
-import usiuLogo from "../assets/usiu-logo.png" 
 import partner2 from "../assets/partner1.jpg"
 import partner3 from "../assets/partner2.png"
 
 const partners = 
 [ 
-    usiuLogo, 
     partner2, 
     partner3, 
 ]; 

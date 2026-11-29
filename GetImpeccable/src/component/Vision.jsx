@@ -67,7 +67,7 @@ const WhyGetImpeccable = () => {
             Motto: Growth is default
           </p>
           <p>
-           Slogan: Where African youths grow, thrive, lead and belong.
+           Slogan: Where African young people grow, thrive, lead, and belong.
           </p>
 
           <i className="bx bx-right-arrow-alt"></i>

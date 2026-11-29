@@ -32,7 +32,7 @@ const slides = [
     image: slide6,
     title: "BECOME",
     highlightTitle: "IMPECCABLE!",
-    subtitle: "We have only just gean the movement. Know more today.",
+    subtitle: "We have only just begun the movement. Learn more today.",
   },
 ];
 
@@ -61,6 +61,11 @@ const whyItems = [
     text: "You realize you just need a better you to be a better professional.",
     image: body4,
     alt: "Young participants standing together during a program",
+  },
+  {
+    text: "Bridge the gap between learning and earning.",
+    image: slide6,
+    alt: "Get Impeccable podcast conversation",
   },
 ];
 
@@ -174,16 +179,17 @@ function Home() {
         <div className="story-grid">
           <div className="story-content">
             <blockquote className="founder-quote">
-              Get Impeccable began its first ever flagship progam: Artistic Impacts in July of 2024,
-             designed to empower art-career seeking young people who have limited access to opportunities and platform needed to evolve.
-             Since then, Get Impeccable has worked directly with young people ages 15 - 35 in the most dedicated way possible to ensure that their
-             dreams are not killed by their community/ backgroung limitiations and stigmas.
+              Get Impeccable launched its first flagship program, Artistic Impacts, in July 2024.
+              It was designed to empower young people pursuing careers in the arts who have limited access
+              to opportunities and the platforms needed to develop. Since then, Get Impeccable has worked
+              directly with young people aged 15–35 to help ensure that their dreams are not limited by
+              community barriers or stigmas.
 
               <br /><br />
 
-         TAs of 2026, we developed our key ready to empower program: Career Accelerator Academy. 
+            In 2026, we developed our flagship Career Accelerator Academy.
             The Get Impeccable Career Accelerator Academy is a structured career-readiness program 
-            that equips career-seeking youths aged 15 – 35 years in remote African communities 
+            that equips career-seeking young people aged 15–35 in remote African communities
             with the professional exposure needed to successfully transition into lifelong career growth opportunities.
             </blockquote>
           </div>
@@ -235,13 +241,10 @@ function Home() {
           <h3>Programs</h3>
 
           <p>
-           Our flagship programs such as Career Accelerator Academy, Digital Unite, and Artistic Impacts, ensure that participants are holistically 
-           equipped with the skills, exposure, and mindset needed to thrive in their chosen career pathways.
-
-           Our Virtual Classes enable is reach a global reach.
-
-           And with destigmatization community campaigns we ensure our participants have a better environment to blossom.
-
+            Our flagship programs, including Career Accelerator Academy, Digital Unite, and Artistic Impacts,
+            equip participants with the skills, exposure, and mindset needed to thrive in their chosen career paths.
+            Through community destigmatization campaigns, we also help create supportive environments where young
+            people can grow and succeed.
           </p>
 
           <Link to="/program">Learn More</Link>

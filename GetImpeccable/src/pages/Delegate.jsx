@@ -30,7 +30,7 @@ const roles = [
   {
     image: imgCampaign,
     title: "Campaign Advocacy",
-    text: "Drive destigmization campaigns that impede young people in remote communities from reaching their desired career and self.",
+    text: "Lead destigmatization campaigns that help young people in remote communities pursue their careers and reach their full potential.",
   },
 ];
 

@@ -22,38 +22,38 @@ import valaineMabou from "../assets/Valaine Mabou.webp";
 const testimonials = [
   {
     name: "Adama Mohaman",
-    role: "Program Participant",
+    role: "Writing Kernel (WK)",
     image: adamaMohaman,
     quote:
-      "The program helped me build confidence and discover skills I never knew I had. Today I am more confident speaking in public and pursuing opportunities.",
+      "Menstrual Health is a very critical issue in every woman's life, and I think everyone, including men, should advocate for it. One of my greatest goals is to become a great author who inspires young people and empowers women on menstrual health.",
   },
   {
-    name: "Audine",
-    role: "Program Participant",
+    name: "Audin Perez",
+    role: "Drawing Kernel (DK)",
     image: audine,
     quote:
-      "The mentorship sessions gave me direction and connected me with people who genuinely cared about my growth.",
+      "Menstruation should not be viewed as something strange, but as an issue that must be addressed. I will use my drawing skills to promote this social well-being for community growth. Please watch out for more of my art at Perez's Art on Instagram and Facebook.",
   },
   {
-    name: "Ayuckocha",
-    role: "Program Participant",
+    name: "Ayukocha Ayuknso",
+    role: "Writing Kernel (WK)",
     image: ayuckocha,
     quote:
-      "Get Impeccable created a supportive environment where I learned practical skills and met inspiring young leaders.",
+      "My core takeaway from this experience is the importance of communication. It is an important skill that, when used properly, will be crucial in breaking stigma. By discussing menstruation more openly, we empower individuals to share their stories and create a supportive community. I hope to use my newly learned writing skills to educate people and be a voice for the voiceless until the world sets things right.",
   },
   {
-    name: "Catherine",
-    role: "Program Participant",
+    name: "Catherine Tardzenyuy",
+    role: "Acting Kernel (AK)",
     image: catherine,
     quote:
-      "The experience encouraged me to think bigger and take action in my community through innovation and service.",
+      "I hope to showcase my acting skills in more film productions and empower people through my films. I also hope to contribute to a more period-friendly world. Thank you, ARIM.",
   },
   {
     name: "Foncham Mc Bright",
-    role: "Program Participant",
+    role: "Drawing Kernel (DK)",
     image: fonchamMcBright,
     quote:
-      "I walked into Apt Mind shy and unsure. I walked out ready to lead my first community workshop — growth really is the default.",
+      "Through Artistic Impacts, I have grown from being a victim of ignorance about menstrual health to becoming a champion of menstrual health awareness. I will help my peers at school gain knowledge about menstruation and contribute to creating a period-friendly world. Artistic Impacts is indeed a wonderful program.",
   },
   {
     name: "Gloire",
@@ -64,10 +64,10 @@ const testimonials = [
   },
   {
     name: "Halipad Kerry",
-    role: "Program Participant",
+    role: "Drawing Kernel (DK)",
     image: halipadKerry,
     quote:
-      "From idea validation to my first pitch, the program gave me the tools and confidence to launch my small business.",
+      "I call on all girls to learn more about menstrual health. I am pleased to have wonderful facilitators who helped me improve my drawing skills and use them to promote menstrual hygiene awareness.",
   },
   {
     name: "Jomi Kerry",
@@ -77,32 +77,32 @@ const testimonials = [
       "During the Menstrual Health Campaign I saw how education and dignity can change a whole community's conversation.",
   },
   {
-    name: "Leslie",
-    role: "Program Participant",
+    name: "Leslie Nguefack",
+    role: "Singing Kernel (SK)",
     image: leslie,
     quote:
-      "Facilitating sessions for younger participants reminded me how far I've come — and how much more we can build together.",
+      "Through my journey with Artistic Impacts, I discovered a wonderful world of singing. It has fostered my creativity and helped me gain deeper knowledge of menstrual hygiene practices. I will use my talent for singing to empower young girls and promote menstrual health.",
   },
   {
-    name: "Loraine",
-    role: "Program Participant",
+    name: "Wedam Lorraine",
+    role: "Singing Kernel (SK)",
     image: loraine,
     quote:
-      "Twenty-one days of small daily wins built a routine I have now kept for a whole year. It really works.",
+      "I learned a lot throughout my Artistic Impacts experience. From the opening ceremony, I gained captivating insights into the use of social media, including how to use it professionally and create positive impact. I hope to express my thoughts and empower others through singing on social media. Having greatly improved my vocal power, range, and musical creativity, I will definitely use my voice to inspire social good. Watch out!",
   },
   {
-    name: "Luciene",
-    role: "Program Participant",
+    name: "Luciene Ndimongang",
+    role: "Writing Kernel (WK)",
     image: luciene,
     quote:
-      "The AI class was practical from day one. I now use what I learned to improve my school projects and my job hunt.",
+      "These past few weeks have been amazing. I have learned a lot about menstruation and the stigma associated with it. My favorite part of this program was the opening ceremony. I had the chance to gain wisdom from incredible facilitators and peers. The opening ceremony alone made me anticipate many improvements for myself within the program. I look forward to writing to create impact and helping others find their voice.",
   },
   {
-    name: "Muhysina",
-    role: "Program Participant",
+    name: "Nancy Muhysina",
+    role: "Acting Kernel (AK)",
     image: muhysina,
     quote:
-      "The coaching helped me rebuild my CV and ace my interview. I landed my first internship three weeks after the program.",
+      "Artistic Impacts has helped develop my self-confidence, as I used to be filled with self-doubt. Through the program, I found a place where my voice was heard and my talents improved. I also learned how to manage my menstrual cycle more easily. I add my voice to further Get Impeccable's mission: in a period-friendly world, girls are empowered and mental health is optimized. Let us promote menstrual health. Let us promote Artistic Impacts.",
   },
   {
     name: "Nouriatu",
@@ -112,18 +112,18 @@ const testimonials = [
       "The sessions gave me a safe space to grow, ask questions, and try new things without fear of failing.",
   },
   {
-    name: "Roily",
-    role: "Program Participant",
+    name: "Roily Asonnyu",
+    role: "Writing Kernel (WK)",
     image: roily,
     quote:
-      "I never imagined a youth program could have such an impact. My confidence and skills have grown beyond what I expected.",
+      "My writing skills have greatly improved. I wonder how my writing talent would have developed if I had not participated in the Artistic Impacts Program. Now, I feel free to talk about menstruation with my peers and hope the world experiences such transformation as well.",
   },
   {
-    name: "Valaine Mabou",
-    role: "Program Participant",
+    name: "Yougang Valaine",
+    role: "Acting Kernel (AK)",
     image: valaineMabou,
     quote:
-      "The community welcomed me from day one. Today I mentor younger participants the way I was once mentored.",
+      "By promoting menstrual health through acting, I realized the importance of strengthening menstrual health advocacy. One of my best moments was interacting with members from the different Kernels and learning their skillful insights into creative advocacy for menstrual health. I am deeply grateful for the Artistic Impacts Program and everyone who made it possible.",
   },
 ];
 

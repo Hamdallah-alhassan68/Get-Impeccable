@@ -95,9 +95,9 @@ const Classes = () => {
           <h2 className="gi-title">Our Classes</h2>
           <span className="gi-underline" aria-hidden="true"></span>
           <p className="gi-subtext">
-            Our reach is global. Take a class today to enhance your career readiness. Your career success starts when you seek growth intentially.
-            Learn, explore, prove and become.
-            We only certify individuals who fully complete the course and projects needed for full credits.
+            Our reach is global. Take a class today to strengthen your career readiness. Your career success begins
+            when you intentionally pursue growth. Learn, explore, demonstrate your abilities, and become more
+            prepared for the future. We certify only individuals who fully complete the course and required projects.
           </p>
         </div>
         <div className="cls-grid">

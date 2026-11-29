@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import "./Podcast.css";
-import heroImage from "../assets/slide7.jpg"; // Consistent hero background image
+import heroImage from "../assets/podcast-hero.png";
 
 // Sample podcast data with placeholder YouTube video IDs & Spotify links
 const podcastEpisodes = [
@@ -59,7 +59,7 @@ const podcastEpisodes = [
     duration: "39 min",
     date: "Sep 15, 2024",
     description:
-      "How youth-led initiatives can thinking globally while acting locally to solve pressing social challenges and inspire fellow youth.",
+      "How youth-led initiatives can think globally while acting locally to solve pressing social challenges and inspire other young people.",
     youtubeId: "hbuBphz_zd4",
     spotifyUrl: "https://open.spotify.com/show/606XhHX7Rd48ivcpTUDMBj?si=W99wfKptT4yc4-HeAgXiTQ&utm_source=copy-link",
     youtubeUrl: "https://www.youtube.com/watch?v=hbuBphz_zd4",

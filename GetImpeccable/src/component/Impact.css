@@ -123,13 +123,13 @@ h3 {
 
 /* DESCRIPTION TEXT - Fixed Contrast & Alignment */
 .card p {
-  color: black; /* High contrast dark green text on golden background */
+  color: black;
   line-height: 1.5;
   font-size: 0.88rem;
   font-weight: 500;
   margin: 0;
   text-align: left;
-  border-top: 1px solid rgba(39, 64, 1, 0.15); /* Clean inline divider above text */
+  border-top: 1px solid rgba(221, 161, 18, 0.18);
   padding-top: 14px;
   width: 100%;
 }

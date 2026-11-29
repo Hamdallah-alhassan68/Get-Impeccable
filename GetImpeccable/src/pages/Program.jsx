@@ -15,14 +15,14 @@ const keyPrograms = [
     title: "Career Accelerator Academy",
     text: "Build career-ready skills, explore your strengths, and get practical guidance to take your next professional step.",
     image: imgCareer,
-    duration: "Career development",
+    duration: "14 weeks",
     mode: "Academy",
   },
   {
     title: "Digital Unite",
     text: "Grow your confidence with accessible digital skills and tools for learning, work, and entrepreneurship.",
     image: imgDigital,
-    duration: "Digital skills",
+    duration: "4 weeks",
     mode: "For everyone",
   },
   {

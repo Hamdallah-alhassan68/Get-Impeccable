@@ -72,7 +72,7 @@ const Footer = () => {
               </div>
             </div>
             <p className="brand-description">
-              Nurturing the talents and life skills of vision-oriented young Africans for a sustainable continent.
+              Nurturing career-seeking youth in remote African communities with the skills, exposure and support to move from learning to earning.
             </p>
             <div className="social-links">
               <a href="#youtube" aria-label="YouTube">

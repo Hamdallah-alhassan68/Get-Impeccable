@@ -22,7 +22,7 @@ const milestones = [
     year: "Apr 2023",
     title: "It Started With a Message",
     image: img2023a,
-    text: "Get Impeccable Podcasts is launched spreading messages of self-empowerment, career success, relationship management and financial improvement.", future: false
+    text: "Get Impeccable Podcasts is launched, sharing messages of self-empowerment, career success, relationship management, and financial improvement.", future: false
   },
   {
     year: "2023",
@@ -35,21 +35,21 @@ const milestones = [
     year: "2024",
     title: "Programs Take Off",
     image: img2024,
-    text: "We launch Artistic Impact, and virtual online sessions on self growth",
+    text: "We launch Artistic Impact and virtual online sessions focused on personal growth.",
     future: false,
   },
   {
     year: "2025",
     title: "Products, Podcast & Classes",
     image: img2025,
-    text: "From the Periodic Maker and virtual classes — we expand how and where young people learn.",
+    text: "Through the Periodic Maker and virtual classes, we expand how and where young people learn.",
     future: false,
   },
   {
     year: "2026",
     title: "Ensuring every young person lands their dream career",
     image: img2026,
-    text: " With the Career Accelarator Academy launched, the gap between learning and earning is sure to close.",
+    text: "With the launch of the Career Accelerator Academy, the gap between learning and earning will continue to close.",
     future: false,
   },
   {

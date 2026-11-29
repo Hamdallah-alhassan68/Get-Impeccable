@@ -28,7 +28,7 @@ const pillars = [
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=960&q=85",
     imageAlt: "A person building digital skills with a laptop",
     title: "Digital Readiness",
-    text: "Through the Digital Unite flagship program, we bridge the digital divide by equipping participants with essential digital skills, tools, and competencies needed to thrive, remain productive, and compete in today's technology-driven world of work",
+    text: "Through the Digital Unite flagship program, we bridge the digital divide by equipping participants with essential digital skills, tools, and competencies needed to thrive, remain productive, and compete in today's technology-driven world of work.",
   },
   {
     image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=960&q=85",
@@ -88,16 +88,17 @@ const About = () => {
 
         <blockquote className="about-founder-quote">
           <p>
-            Get Impeccable began its first ever flagship progam: Artistic Impacts in July of 2024,
-             designed to empower art-career seeking young people who have limited access to opportunities and platform needed to evolve.
-             Since then, Get Impeccable has worked directly with young people ages 15 - 35 in the most dedicated way possible to ensure that their
-             dreams are not killed by their community/ backgroung limitiations and stigmas.
+            Get Impeccable launched its first flagship program, Artistic Impacts, in July 2024.
+            It was designed to empower young people pursuing careers in the arts who have limited access
+            to opportunities and the platforms needed to develop. Since then, Get Impeccable has worked
+            directly with young people aged 15–35 to help ensure that their dreams are not limited by
+            community barriers or stigmas.
           </p>
 
           <p>
-            As of 2026, we developed our key ready to empower program: Career Accelerator Academy. 
-            The Get Impeccable Career Accelerator Academy is a structured career-readiness program 
-            that equips career-seeking youths aged 15 – 35 years in remote African communities 
+            In 2026, we developed our flagship Career Accelerator Academy.
+            The Get Impeccable Career Accelerator Academy is a structured career-readiness program
+            that equips career-seeking young people aged 15–35 in remote African communities
             with the professional exposure needed to successfully transition into lifelong career growth opportunities.
   
           </p>

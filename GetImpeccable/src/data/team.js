@@ -1,14 +1,15 @@
 import preciousPic from "../assets/Precious.jpeg";
 import nafissatouPic from "../assets/Nafissatou.jpeg";
 import hamdallahPic from "../assets/Hamda.webp";
+import aswanPic from "../assets/aswan-eugene.png";
 
 const teamMembers = [
   {
     name: "Precious Andin",
-    role: "Founder & Executive Director",
-    country: "Cameroon",
+    role: "Lead Generally",
+    country: "",
     image: preciousPic,
-    linkedin: "https://www.linkedin.com/in/precious-andin",
+    linkedin: "https://www.linkedin.com/in/precious-andin-foncham-b23633258?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     summary:
       "Precious founded Get Impeccable in April 2023 and leads its work empowering young Africans to grow, lead, and create impact.",
   },
@@ -31,19 +32,10 @@ const teamMembers = [
       "Hamdallah builds and maintains Get Impeccable's digital platforms, ensuring the movement's story, programs, and opportunities reach young people across the continent online.",
   },
   {
-    name: "Precious Andin",
-    role: "Founder & Executive Director",
-    country: "Kenya",
-    image: preciousPic,
-    linkedin: "https://www.linkedin.com/in/precious-andin",
-    summary:
-      "Precious founded Get Impeccable in April 2023 and leads its work empowering young Africans to grow, lead, and create impact.",
-  },
-  {
     name: "Aswan Eugene",
     role: "Regional Coordinator",
     country: "Kenya",
-    image: "https://randomuser.me/api/portraits/men/86.jpg",
+    image: aswanPic,
     linkedin: "https://www.linkedin.com/in/aswan-eugene",
     summary:
       "Aswan leads Get Impeccable's work in Kenya. With a background in youth development, he supports program delivery, partnerships, and the growth of the movement across the region.",
