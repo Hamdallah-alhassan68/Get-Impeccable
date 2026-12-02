@@ -61,7 +61,7 @@ body {
 
 /* Flip cards show the story first and reveal the portrait on hover or focus. */
 .testimonial-card {
-  height: 560px;
+  height: 500px;
   min-width: 0;
   perspective: 1000px;
   outline: none;
@@ -239,7 +239,7 @@ body {
   }
 
   .testimonial-card {
-    height: 520px;
+    height: 480px;
   }
 }
 
@@ -258,7 +258,7 @@ body {
   }
 
   .testimonial-card {
-    height: 500px;
+    height: 460px;
   }
 }
 
