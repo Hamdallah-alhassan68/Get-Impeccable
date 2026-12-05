@@ -18,7 +18,7 @@ const teamMembers = [
     role: "Regional Coordinator",
     country: "Cameroon",
     image: nafissatouPic,
-    linkedin: "https://www.linkedin.com/in/nafissatou",
+    linkedin: "https://www.linkedin.com/in/kiven-nafissatou-b27507187?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     summary:
       "Nafissatou coordinates Get Impeccable's activities across Cameroon, connecting local communities with opportunities for youth empowerment.",
   },
@@ -27,7 +27,7 @@ const teamMembers = [
     role: "Web Developer",
     country: "Kenya",
     image: hamdallahPic,
-    linkedin: "https://www.linkedin.com/in/hamdallah-allhassan",
+    linkedin: "https://www.linkedin.com/in/hamdallahalhassan",
     summary:
       "Hamdallah builds and maintains Get Impeccable's digital platforms, ensuring the movement's story, programs, and opportunities reach young people across the continent online.",
   },
@@ -36,7 +36,7 @@ const teamMembers = [
     role: "Regional Coordinator",
     country: "Kenya",
     image: aswanPic,
-    linkedin: "https://www.linkedin.com/in/aswan-eugene",
+    linkedin: "https://www.linkedin.com/in/aswani-eugene-dimbi-5b9635353?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     summary:
       "Aswan leads Get Impeccable's work in Kenya. With a background in youth development, he supports program delivery, partnerships, and the growth of the movement across the region.",
   },

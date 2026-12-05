@@ -32,7 +32,7 @@ const WhyGetImpeccable = () => {
           <h2>Our Vision</h2>
 
           <p>
-           To nurture an inclusive ecosystem that enables African youth to thrive, strengthen leadership capacity, and enhance economic and social well-being of society.
+            By 2032, Get Impeccable is a leading African organisation in career readiness and workforce transition.
           </p>
 
           <i className="bx bx-right-arrow-alt"></i>
@@ -48,7 +48,7 @@ const WhyGetImpeccable = () => {
           <h2>Our Mission</h2>
 
           <p>
-            To enhance the life skills of young Africans using 4 pillars of Growth: self-improvement, relationship management, career success and financial growth.
+            Empower career-seeking youth in remote African communities with the skills, exposure, and support to move from learning to earning.
           </p>
 
           <i className="bx bx-right-arrow-alt"></i>

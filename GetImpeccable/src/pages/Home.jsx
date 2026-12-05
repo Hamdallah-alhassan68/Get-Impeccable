@@ -170,9 +170,7 @@ function Home() {
 
         <span className="overline"></span>
 
-        <p className="mission-text">
-         To empower career-seeking youth in remote African communities with the skills, exposure, and support needed to transition from learning to earning. 
-        </p>
+       
       </div>
 
       <section className="story-section" id="story">
@@ -203,7 +201,7 @@ function Home() {
         <div className="home-why-header">
           <h2 id="home-why-title">Why Get Impeccable?</h2>
           <span className="overline" aria-hidden="true"></span>
-          <p>We help young people build the confidence and capabilities to shape their futures.</p>
+         
         </div>
         <ol className="home-why-list">
           {whyItems.map((item, index) => (
@@ -227,9 +225,7 @@ function Home() {
 
         <span className="overline"></span>
 
-        <p className="section-text">
-          We bridge opportunity gaps through career readiness, digital empowerment, mentorship, and creativity.
-        </p>
+        
       </div>
 
       <div className="whatwedo-container">

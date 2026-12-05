@@ -110,12 +110,10 @@ const Contact = () => {
       {/* ================= 3. CONTACT FORM ================= */}
       <section className="ct-section ct-section-gold" id="form">
         <div className="gi-header">
-          <span className="gi-eyebrow">Say hello</span>
+        
           <h2 className="gi-title">Send Us a Message</h2>
           <span className="gi-underline" aria-hidden="true"></span>
-          <p className="gi-subtext">
-            Fill in the form and our team will get back to you.
-          </p>
+          
         </div>
         <div className="ct-form-wrap">
           {status === "ok" ? (

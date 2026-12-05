@@ -130,13 +130,10 @@ const Podcast = () => {
       {/* ================= 2. EPISODES GRID ================= */}
       <section className="podcast-episodes" id="episodes">
         <div className="podcast-section-header">
-          <span className="podcast-section-eyebrow">Recent Episodes</span>
+
           <h2 className="podcast-section-title">Explore Our Podcast Library</h2>
           <span className="podcast-underline" aria-hidden="true"></span>
-          <p className="podcast-section-text">
-            Listen or watch our latest discussions designed to help you build habits, grow your career,
-            and unlock your highest potential.
-          </p>
+         
         </div>
 
         <div className="podcast-grid">

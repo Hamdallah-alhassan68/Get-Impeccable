@@ -106,10 +106,7 @@ const Milestones = () => {
 
         <span className="overline"></span>
 
-        <p className="mission-text">
-          To empower career-seeking youth in remote African communities with the skills,
-           exposure, and support needed to transition from learning to earning.
-        </p>
+      
       </div>
       <section className="roadmap-section">
         <div className="roadmap-header"></div>

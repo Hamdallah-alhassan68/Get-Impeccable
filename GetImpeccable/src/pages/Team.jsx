@@ -24,10 +24,7 @@ const Team = () => {
       <div className="team-page-header">
         <h1 className="team-page-title">Meet Our Team</h1>
         <span className="team-page-underline" aria-hidden="true"></span>
-        <p className="team-page-text">
-          The young leaders behind Get Impeccable — working across Cameroon and
-          Kenya to make growth the default.
-        </p>
+        
       </div>
 
       <div className="team-page-filters" role="group" aria-label="Filter team by country">

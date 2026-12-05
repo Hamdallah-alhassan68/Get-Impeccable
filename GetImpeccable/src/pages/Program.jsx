@@ -119,26 +119,20 @@ const Program = () => (
 
     <section className="wd-section wd-section-light" id="key-programs">
       <div className="gi-header">
-        <span className="gi-eyebrow">Learn and grow</span>
+        
         <h2 className="gi-title">Key Programs</h2>
         <span className="gi-underline" aria-hidden="true" />
-        <p className="gi-subtext">
-          Explore practical pathways to career growth, digital confidence, and
-          creative expression.
-        </p>
+      
       </div>
       <ProgramCards items={keyPrograms} actionLabel="Explore Program" actionTo="/opportunities" />
     </section>
 
     <section className="wd-section wd-section-gold" id="campaigns">
       <div className="gi-header">
-        <span className="gi-eyebrow">Take action together</span>
+        
         <h2 className="gi-title">Campaigns</h2>
         <span className="gi-underline" aria-hidden="true" />
-        <p className="gi-subtext">
-          Join community-led campaigns that raise awareness and support
-          healthier, more connected lives.
-        </p>
+       
       </div>
       <ProgramCards items={campaigns} actionLabel="Take Part" actionTo="/opportunities" flip />
     </section>
