@@ -6,6 +6,8 @@ import TeamCard from "../component/TeamCard";
 import TeamModal from "../component/TeamModal";
 import teamMembers from "../data/team";
 import heroImage from "../assets/slide7.jpg";
+import careerReadinessImage from "../assets/career-readiness-mentoring.png";
+import digitalReadinessImage from "../assets/digital-readiness-training.png";
 
 // SDG Image Imports
 import sdg4 from "../assets/sdg4.jpg";
@@ -19,14 +21,14 @@ const featuredTeam = teamMembers.slice(0, 3);
 
 const pillars = [
   {
-    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=960&q=85",
-    imageAlt: "Young professionals collaborating around a table",
+    image: careerReadinessImage,
+    imageAlt: "A young woman discussing her education and career with a mentor",
     title: "Career Readiness",
     text: "Through the Career Accelerator Academy, participants undertake a structured journey from self-discovery and career definition to practical application, industry immersion, entrepreneurial thinking and successful workforce transition.",
   },
   {
-    image: "https://images.pexels.com/photos/30879378/pexels-photo-30879378.jpeg?auto=compress&cs=tinysrgb&w=960",
-    imageAlt: "African learners developing digital skills in a computer lab",
+    image: digitalReadinessImage,
+    imageAlt: "A learner receiving guidance while practicing digital skills on a computer",
     title: "Digital Readiness",
     text: "Through the Digital Unite flagship program, we bridge the digital divide by equipping participants with essential digital skills, tools, and competencies needed to thrive, remain productive, and compete in today's technology-driven world of work.",
   },
