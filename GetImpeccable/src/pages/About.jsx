@@ -19,8 +19,8 @@ const featuredTeam = teamMembers.slice(0, 3);
 
 const pillars = [
   {
-    image: "https://images.pexels.com/photos/16850257/pexels-photo-16850257.jpeg?auto=compress&cs=tinysrgb&w=960",
-    imageAlt: "A mentor guiding young learners through hands-on carpentry training",
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=960&q=85",
+    imageAlt: "Young professionals collaborating around a table",
     title: "Career Readiness",
     text: "Through the Career Accelerator Academy, participants undertake a structured journey from self-discovery and career definition to practical application, industry immersion, entrepreneurial thinking and successful workforce transition.",
   },
@@ -31,8 +31,8 @@ const pillars = [
     text: "Through the Digital Unite flagship program, we bridge the digital divide by equipping participants with essential digital skills, tools, and competencies needed to thrive, remain productive, and compete in today's technology-driven world of work.",
   },
   {
-    image: "https://images.pexels.com/photos/5928293/pexels-photo-5928293.jpeg?auto=compress&cs=tinysrgb&w=960",
-    imageAlt: "An African artist painting a colorful canvas in his studio",
+    image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=960&q=85",
+    imageAlt: "An artist painting on a canvas",
     title: "Creative Empowerment",
     text: "Through Artistic Impacts, we empower young creatives with the skills, exposure, and opportunities needed to grow their artistic talents, express their creativity, and build sustainable careers in the creative industry",
   }
